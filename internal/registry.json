@@ -1,0 +1,176 @@
+{
+  "schema": "slc-course-registry/1",
+  "generatedAt": "2026-12-09T15:12:14.535Z",
+  "note": "内部维护资料：将真实播放失败记录中的课件标识映射到产物、分段文件与排障材料。",
+  "courseware": {
+    "slc-course-greetings": {
+      "coursewareId": "slc-course-greetings",
+      "releases": {
+        "1.0.0": {
+          "buildId": "slc-course-greetings-1.0.0",
+          "theme": "v1",
+          "fictional": false,
+          "packageDir": "release/slc-course-greetings-1.0.0",
+          "zip": "release/slc-course-greetings-1.0.0.zip",
+          "zipBytes": 292810,
+          "zipSha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471",
+          "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+          "diagnosticsDir": "internal/diagnostics/slc-course-greetings-1.0.0",
+          "bindingSig": "1e30afa4170d63a12157392892e3a124fe190c6789a4590f95f8acaecfde98d9",
+          "segments": [
+            {
+              "segmentId": "seg-01",
+              "index": 1,
+              "title": "认识手语",
+              "mediaPath": "media/seg-01-intro.mp4",
+              "subtitlePath": "subtitles/seg-01-intro.vtt",
+              "practicePath": "practice/seg-01-intro.png"
+            },
+            {
+              "segmentId": "seg-02",
+              "index": 2,
+              "title": "挥手问好",
+              "mediaPath": "media/seg-02-wave.mp4",
+              "subtitlePath": "subtitles/seg-02-wave.vtt",
+              "practicePath": "practice/seg-02-wave.png"
+            },
+            {
+              "segmentId": "seg-03",
+              "index": 3,
+              "title": "数字一到五",
+              "mediaPath": "media/seg-03-numbers.mp4",
+              "subtitlePath": "subtitles/seg-03-numbers.vtt",
+              "practicePath": "practice/seg-03-numbers.png"
+            },
+            {
+              "segmentId": "seg-04",
+              "index": 4,
+              "title": "谢谢与再见",
+              "mediaPath": "media/seg-04-thanks.mp4",
+              "subtitlePath": "subtitles/seg-04-thanks.vtt",
+              "practicePath": "practice/seg-04-thanks.png"
+            }
+          ]
+        },
+        "1.1.0": {
+          "buildId": "slc-course-greetings-1.1.0",
+          "theme": "v2",
+          "fictional": false,
+          "packageDir": "release/slc-course-greetings-1.1.0",
+          "zip": "release/slc-course-greetings-1.1.0.zip",
+          "zipBytes": 287825,
+          "zipSha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c",
+          "packageDigest": "ec90b3961dbca63de644ab07809af9e108549ba210989ae8345eab467ee8feba",
+          "diagnosticsDir": "internal/diagnostics/slc-course-greetings-1.1.0",
+          "bindingSig": "55d82c0c3b711b22bb2289d67840a89d1d20430568c4f4c431d851165c2417c6",
+          "segments": [
+            {
+              "segmentId": "seg-01",
+              "index": 1,
+              "title": "认识手语",
+              "mediaPath": "media/seg-01-intro.mp4",
+              "subtitlePath": "subtitles/seg-01-intro.vtt",
+              "practicePath": "practice/seg-01-intro.png"
+            },
+            {
+              "segmentId": "seg-02",
+              "index": 2,
+              "title": "挥手问好",
+              "mediaPath": "media/seg-02-wave.mp4",
+              "subtitlePath": "subtitles/seg-02-wave.vtt",
+              "practicePath": "practice/seg-02-wave.png"
+            },
+            {
+              "segmentId": "seg-03",
+              "index": 3,
+              "title": "数字一到五",
+              "mediaPath": "media/seg-03-numbers.mp4",
+              "subtitlePath": "subtitles/seg-03-numbers.vtt",
+              "practicePath": "practice/seg-03-numbers.png"
+            },
+            {
+              "segmentId": "seg-04",
+              "index": 4,
+              "title": "谢谢与再见",
+              "mediaPath": "media/seg-04-thanks.mp4",
+              "subtitlePath": "subtitles/seg-04-thanks.vtt",
+              "practicePath": "practice/seg-04-thanks.png"
+            }
+          ]
+        }
+      }
+    },
+    "fable-sign-alpha": {
+      "coursewareId": "fable-sign-alpha",
+      "releases": {
+        "0.1.0": {
+          "buildId": "fable-sign-alpha-0.1.0",
+          "theme": "fable",
+          "fictional": true,
+          "packageDir": "fixtures/fictional/fable-a",
+          "packageDigest": "35c3ff24b2acda5c27bc97a47cc4ac549d64b1c1233c754b829f70331d94cbf9",
+          "diagnosticsDir": "internal/diagnostics/fable-sign-alpha-0.1.0",
+          "bindingSig": "f7f8e1f173fd6d019aae45197f6cdcdbfdfe3f82d5129352f310d6aafb0409cd",
+          "segments": [
+            {
+              "segmentId": "fable-a-seg1",
+              "index": 1,
+              "title": "虚构课件 A · 社区菜单手语",
+              "mediaPath": "media/seg1.mp4",
+              "subtitlePath": "subtitles/seg1.vtt",
+              "practicePath": "practice/seg1.png"
+            }
+          ]
+        }
+      }
+    },
+    "fable-sign-beta": {
+      "coursewareId": "fable-sign-beta",
+      "releases": {
+        "0.2.0": {
+          "buildId": "fable-sign-beta-0.2.0",
+          "theme": "fable",
+          "fictional": true,
+          "packageDir": "fixtures/fictional/fable-b",
+          "packageDigest": "c9f8e6a5f3aecd736d19fe516728ef6ca289f291a7fe41e0ac256ee1981e9feb",
+          "diagnosticsDir": "internal/diagnostics/fable-sign-beta-0.2.0",
+          "bindingSig": "1bde4317e16fec010f33a6334a0bc4e0640d2eae4bbd0c5b63e22710df6df549",
+          "segments": [
+            {
+              "segmentId": "fable-b-seg1",
+              "index": 1,
+              "title": "虚构课件 B · 路口通行手势",
+              "mediaPath": "media/seg1.mp4",
+              "subtitlePath": "subtitles/seg1.vtt",
+              "practicePath": "practice/seg1.png"
+            }
+          ]
+        }
+      }
+    },
+    "fable-sign-gamma": {
+      "coursewareId": "fable-sign-gamma",
+      "releases": {
+        "0.3.0": {
+          "buildId": "fable-sign-gamma-0.3.0",
+          "theme": "fable",
+          "fictional": true,
+          "packageDir": "fixtures/fictional/fable-c",
+          "packageDigest": "e0e219e50209b25828aa8c368c6194d31acbcebb05702d79223b7f9af14eba60",
+          "diagnosticsDir": "internal/diagnostics/fable-sign-gamma-0.3.0",
+          "bindingSig": "63a0482b35e9e8c41a2018a1ee5a3c242b42ad2233b8d8edd2536415c4a9740f",
+          "segments": [
+            {
+              "segmentId": "fable-c-seg1",
+              "index": 1,
+              "title": "虚构课件 C · 天气表达",
+              "mediaPath": "media/seg1.mp4",
+              "subtitlePath": "subtitles/seg1.vtt",
+              "practicePath": "practice/seg1.png"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

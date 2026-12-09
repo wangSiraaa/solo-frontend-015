@@ -1,0 +1,48 @@
+{"ts":"2026-12-09T15:18:59.198Z","method":"GET","path":"/","status":200,"bytes":519,"ms":36,"ua":"node"}
+{"ts":"2026-12-09T15:19:00.067Z","method":"GET","path":"/downloads/slc-course-greetings-1.0.0.zip","status":200,"bytes":292810,"ms":209,"ua":"node"}
+{"ts":"2026-12-09T15:19:00.198Z","method":"GET","path":"/downloads/slc-course-greetings-1.1.0.zip","status":200,"bytes":287825,"ms":48,"ua":"node"}
+{"ts":"2026-12-09T15:19:01.060Z","method":"GET","path":"/internal/registry.json","status":404,"bytes":0,"ms":3,"ua":"node","reason":"missing"}
+{"ts":"2026-12-09T15:19:01.062Z","method":"GET","path":"/src/app/main.js","status":404,"bytes":0,"ms":1,"ua":"node","reason":"missing"}
+{"ts":"2026-12-09T15:19:01.064Z","method":"GET","path":"/internal/diagnostics/slc-course-greetings-1.0.0/app.js.map","status":404,"bytes":0,"ms":1,"ua":"node","reason":"missing"}
+{"ts":"2026-12-09T15:19:01.067Z","method":"GET","path":"/assets/app.d23cd1a615.js.map","status":404,"bytes":0,"ms":1,"ua":"node","reason":"missing"}
+{"ts":"2026-12-09T15:19:01.072Z","method":"GET","path":"/package.json","status":404,"bytes":0,"ms":2,"ua":"node","reason":"missing"}
+{"ts":"2026-12-09T15:19:01.243Z","method":"GET","path":"/","status":200,"bytes":519,"ms":12,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.319Z","method":"GET","path":"/assets/app.da60ec1b71.css","status":200,"bytes":11360,"ms":17,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.328Z","method":"GET","path":"/assets/app.6b4c23b42b.js","status":200,"bytes":32190,"ms":25,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.375Z","method":"GET","path":"/course-manifest.json","status":200,"bytes":3591,"ms":9,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.413Z","method":"GET","path":"/data/courses.json","status":200,"bytes":5956,"ms":10,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.515Z","method":"GET","path":"/release-info.json","status":200,"bytes":548,"ms":4,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:01.701Z","method":"GET","path":"/downloads/slc-course-greetings-1.0.0.zip","status":200,"bytes":292810,"ms":25,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.057Z","method":"GET","path":"/","status":200,"bytes":519,"ms":17,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.097Z","method":"GET","path":"/assets/app.da60ec1b71.css","status":200,"bytes":11360,"ms":3,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.113Z","method":"GET","path":"/assets/app.6b4c23b42b.js","status":200,"bytes":32190,"ms":19,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.140Z","method":"GET","path":"/course-manifest.json","status":200,"bytes":3591,"ms":13,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.229Z","method":"GET","path":"/data/courses.json","status":200,"bytes":5956,"ms":11,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:02.960Z","method":"GET","path":"/data/courses.json","status":200,"bytes":5956,"ms":36,"ua":"node"}
+{"ts":"2026-12-09T15:19:03.704Z","method":"GET","path":"/subtitles/seg-01-intro.vtt","status":200,"bytes":186,"ms":215,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:03.813Z","method":"GET","path":"/media/seg-01-intro.mp4","status":206,"bytes":10144,"ms":182,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36","range":"bytes=0-"}
+{"ts":"2026-12-09T15:19:08.793Z","method":"GET","path":"/practice/seg-01-intro.png","status":200,"bytes":60574,"ms":53,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:09.508Z","method":"GET","path":"/subtitles/seg-02-wave.vtt","status":200,"bytes":259,"ms":39,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:09.642Z","method":"GET","path":"/media/seg-02-wave.mp4","status":206,"bytes":11527,"ms":138,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36","range":"bytes=0-"}
+{"ts":"2026-12-09T15:19:14.850Z","method":"GET","path":"/practice/seg-02-wave.png","status":200,"bytes":62065,"ms":46,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:15.551Z","method":"GET","path":"/subtitles/seg-03-numbers.vtt","status":200,"bytes":274,"ms":31,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:15.641Z","method":"GET","path":"/media/seg-03-numbers.mp4","status":206,"bytes":6741,"ms":38,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36","range":"bytes=0-"}
+{"ts":"2026-12-09T15:19:19.512Z","method":"GET","path":"/practice/seg-03-numbers.png","status":200,"bytes":52135,"ms":36,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:19.779Z","method":"GET","path":"/subtitles/seg-04-thanks.vtt","status":200,"bytes":256,"ms":11,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:19:19.791Z","method":"GET","path":"/media/seg-04-thanks.mp4","status":206,"bytes":12307,"ms":23,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36","range":"bytes=0-"}
+{"ts":"2026-12-09T15:19:23.364Z","method":"GET","path":"/practice/seg-04-thanks.png","status":200,"bytes":65083,"ms":50,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:09.517Z","method":"GET","path":"/update/channel.json","status":200,"bytes":1238,"ms":104,"ua":"node"}
+{"ts":"2026-12-09T15:20:09.731Z","method":"GET","path":"/update/manifests/slc-course-greetings-1.1.0.json","status":200,"bytes":3591,"ms":73,"ua":"node"}
+{"ts":"2026-12-09T15:20:09.872Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/assets/app.6b4c23b42b.js","status":200,"bytes":32190,"ms":65,"ua":"node"}
+{"ts":"2026-12-09T15:20:10.440Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/data/courses.json","status":200,"bytes":5956,"ms":61,"ua":"node"}
+{"ts":"2026-12-09T15:20:10.701Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/index.html","status":200,"bytes":519,"ms":47,"ua":"node"}
+{"ts":"2026-12-09T15:20:11.065Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/media/seg-02-wave.mp4","status":200,"bytes":11527,"ms":37,"ua":"node"}
+{"ts":"2026-12-09T15:20:17.266Z","method":"GET","path":"/update/channel.json","status":200,"bytes":1238,"ms":32,"ua":"node"}
+{"ts":"2026-12-09T15:20:17.419Z","method":"GET","path":"/update/manifests/slc-course-greetings-1.1.0.json","status":200,"bytes":3591,"ms":77,"ua":"node"}
+{"ts":"2026-12-09T15:20:17.527Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/assets/app.6b4c23b42b.js","status":200,"bytes":32190,"ms":62,"ua":"node"}
+{"ts":"2026-12-09T15:20:17.937Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/data/courses.json","status":200,"bytes":5956,"ms":18,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.001Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/index.html","status":200,"bytes":519,"ms":4,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.099Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/media/seg-02-wave.mp4","status":200,"bytes":11527,"ms":17,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.232Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/practice/seg-02-wave.png","status":200,"bytes":62065,"ms":18,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.269Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/subtitles/seg-02-wave.vtt","status":200,"bytes":259,"ms":7,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.324Z","method":"GET","path":"/update/files/slc-course-greetings-1.1.0/%E7%A6%BB%E7%BA%BF%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.txt","status":200,"bytes":580,"ms":10,"ua":"node"}

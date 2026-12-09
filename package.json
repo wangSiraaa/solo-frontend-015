@@ -1,0 +1,27 @@
+{
+  "name": "slc-open-course",
+  "version": "1.1.0",
+  "private": true,
+  "description": "手语公开课：可在线阅读、可离线分发的分段视频/提示/练习课程，含课件身份核对与内部排障核验",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build/gen-media.mjs && node src/build/build-packages.mjs && node src/build/build-fictional.mjs && node src/build/make-diagnostics.mjs",
+    "build:media": "node src/build/gen-media.mjs",
+    "build:packages": "node src/build/build-packages.mjs",
+    "build:fictional": "node src/build/build-fictional.mjs",
+    "build:diagnostics": "node src/build/make-diagnostics.mjs",
+    "start": "node src/server/static-server.mjs --root site --port ${PORT:-8080}",
+    "start:prefix": "BASE_PREFIX=/slc node src/server/static-server.mjs --root site --port ${PORT:-8080}",
+    "serve:release": "node src/server/static-server.mjs --root release/slc-course-1.1.0 --port ${PORT:-8081}",
+    "verify": "node verify/run-verify.mjs",
+    "test": "node verify/run-verify.mjs",
+    "diagnose": "node internal/tools/diagnose.mjs",
+    "diagnose:swap": "node internal/tools/verify-swap-matrix.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "ffmpeg-static": "^5.2.0",
+    "playwright": "^1.49.0",
+    "source-map": "^0.6.1"
+  }
+}

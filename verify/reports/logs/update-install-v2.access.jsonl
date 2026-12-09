@@ -1,0 +1,8 @@
+{"ts":"2026-12-09T15:20:18.553Z","method":"GET","path":"/","status":200,"bytes":519,"ms":31,"ua":"node"}
+{"ts":"2026-12-09T15:20:18.930Z","method":"GET","path":"/","status":200,"bytes":519,"ms":26,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.136Z","method":"GET","path":"/assets/app.6b4c23b42b.js","status":200,"bytes":32190,"ms":24,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.164Z","method":"GET","path":"/assets/app.da60ec1b71.css","status":200,"bytes":11360,"ms":57,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.268Z","method":"GET","path":"/course-manifest.json","status":200,"bytes":3591,"ms":41,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.449Z","method":"GET","path":"/data/courses.json","status":200,"bytes":5956,"ms":41,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.735Z","method":"GET","path":"/subtitles/seg-02-wave.vtt","status":200,"bytes":259,"ms":57,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"}
+{"ts":"2026-12-09T15:20:19.819Z","method":"GET","path":"/media/seg-02-wave.mp4","status":206,"bytes":11527,"ms":38,"ua":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36","range":"bytes=0-"}

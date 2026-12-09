@@ -1,0 +1,34 @@
+{
+  "schema": "slc-update-channel/1",
+  "coursewareId": "slc-course-greetings",
+  "latest": "1.1.0",
+  "generatedAt": "2026-12-09T15:12:09.440Z",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "builtAt": "2026-11-20T09:00:00.000Z",
+      "zip": "downloads/slc-course-greetings-1.0.0.zip",
+      "zipBytes": 292810,
+      "zipSha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471",
+      "manifest": "update/manifests/slc-course-greetings-1.0.0.json",
+      "filesRoot": "update/files/slc-course-greetings-1.0.0",
+      "change": null
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "builtAt": "2026-12-08T10:30:00.000Z",
+      "zip": "downloads/slc-course-greetings-1.1.0.zip",
+      "zipBytes": 287825,
+      "zipSha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c",
+      "manifest": "update/manifests/slc-course-greetings-1.1.0.json",
+      "filesRoot": "update/files/slc-course-greetings-1.1.0",
+      "change": {
+        "segmentId": "seg-02",
+        "title": "挥手问好动作修订",
+        "note": "第 2 小节「挥手问好」改为掌心朝向自己、以手腕带动摆动，并更新字幕与练习图。"
+      }
+    }
+  ]
+}

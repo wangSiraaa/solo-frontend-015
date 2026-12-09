@@ -1,0 +1,7 @@
+node_modules/
+verify/tmp/
+media-build/frames/
+tools/fonts/*.otf
+*.log
+/tmp/
+.DS_Store

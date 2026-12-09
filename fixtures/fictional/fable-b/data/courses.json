@@ -1,0 +1,48 @@
+{
+  "schema": "slc-course-data/1",
+  "coursewareId": "fable-sign-beta",
+  "version": "0.2.0",
+  "releaseTag": "fable-b",
+  "builtAt": "2026-12-01T00:00:00.000Z",
+  "course": {
+    "courseId": "fable-sign-beta",
+    "series": "虚构课件（测试夹具）",
+    "lessonNo": 0,
+    "title": "虚构课件 B · 路口通行手势",
+    "subtitle": "用于核对播放器通用性与排障换包的虚构课件 B。",
+    "summary": "用于核对播放器通用性与排障换包的虚构课件 B。",
+    "audience": "自动化核对 / 排障换包测试",
+    "durationMinutes": 1,
+    "segmentCount": 1,
+    "segments": [
+      {
+        "id": "fable-b-seg1",
+        "index": 1,
+        "code": "FABLE-B",
+        "title": "路口通行手势",
+        "short": "用于核对播放器通用性与排障换包的虚构课件 B。",
+        "durationSec": 1.8,
+        "video": "media/seg1.mp4",
+        "subtitles": "subtitles/seg1.vtt",
+        "practiceImage": "practice/seg1.png",
+        "cues": [
+          {
+            "start": 0.1,
+            "end": 1,
+            "text": "虚构课件 B：路口通行手势"
+          },
+          {
+            "start": 1.05,
+            "end": 1.75,
+            "text": "画面为琥珀色，角标 FABLE-B · 0.2"
+          }
+        ],
+        "prompts": [
+          "虚构提示 B1：请确认这是 FABLE-B 课件",
+          "虚构提示 B2：观察摆动轨迹与 A 不同"
+        ],
+        "practiceCaption": "虚构课件 B 的练习图，配色为琥珀色。"
+      }
+    ]
+  }
+}

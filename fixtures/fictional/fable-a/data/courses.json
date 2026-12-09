@@ -1,0 +1,48 @@
+{
+  "schema": "slc-course-data/1",
+  "coursewareId": "fable-sign-alpha",
+  "version": "0.1.0",
+  "releaseTag": "fable-a",
+  "builtAt": "2026-12-01T00:00:00.000Z",
+  "course": {
+    "courseId": "fable-sign-alpha",
+    "series": "虚构课件（测试夹具）",
+    "lessonNo": 0,
+    "title": "虚构课件 A · 社区菜单手语",
+    "subtitle": "用于核对播放器通用性与排障换包的虚构课件 A。",
+    "summary": "用于核对播放器通用性与排障换包的虚构课件 A。",
+    "audience": "自动化核对 / 排障换包测试",
+    "durationMinutes": 1,
+    "segmentCount": 1,
+    "segments": [
+      {
+        "id": "fable-a-seg1",
+        "index": 1,
+        "code": "FABLE-A",
+        "title": "社区菜单手语",
+        "short": "用于核对播放器通用性与排障换包的虚构课件 A。",
+        "durationSec": 1.6,
+        "video": "media/seg1.mp4",
+        "subtitles": "subtitles/seg1.vtt",
+        "practiceImage": "practice/seg1.png",
+        "cues": [
+          {
+            "start": 0.1,
+            "end": 0.9,
+            "text": "虚构课件 A：点菜时的手语"
+          },
+          {
+            "start": 0.95,
+            "end": 1.55,
+            "text": "这是一段仅用于测试的合成画面与字幕"
+          }
+        ],
+        "prompts": [
+          "虚构提示 A1：请确认这是 FABLE-A 课件",
+          "虚构提示 A2：核对画面角标为 FABLE-A · 0.1"
+        ],
+        "practiceCaption": "虚构课件 A 的练习图，配色为青绿色。"
+      }
+    ]
+  }
+}

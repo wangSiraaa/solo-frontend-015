@@ -1,0 +1,77 @@
+{
+  "packageSizes": {
+    "v1ZipKiB": 285.9,
+    "v2ZipKiB": 281.1,
+    "v1MediaKiB": 279.2,
+    "v2MediaKiB": 274,
+    "limits": {
+      "mediaPerVersionMiB": 2,
+      "packageMiB": 4,
+      "scriptFirstVisitKiB": 180
+    }
+  },
+  "onlineFirstVisit": {
+    "catalogWallMs": 439,
+    "segmentListWallMs": 580,
+    "segmentListInPageMs": 474,
+    "scriptBytesFromTiming": 32190,
+    "scriptKiB": 31.4,
+    "scriptCount": 4,
+    "jsFile": "assets/app.6b4c23b42b.js",
+    "jsDiskBytes": 32190,
+    "jsDiskKiB": 31.4,
+    "budgetKiB": 180
+  },
+  "offlineV1Ttp": {
+    "nodeWallMs": 751,
+    "firstCanPlayInPageMs": 634,
+    "firstPlayingInPageMs": 688
+  },
+  "updateTransfer": {
+    "deltaPayloadBytes": 113096,
+    "deltaPayloadKiB": 110.4,
+    "changedFiles": [
+      {
+        "path": "assets/app.6b4c23b42b.js",
+        "bytes": 32190,
+        "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+      },
+      {
+        "path": "data/courses.json",
+        "bytes": 5956,
+        "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+      },
+      {
+        "path": "index.html",
+        "bytes": 519,
+        "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+      },
+      {
+        "path": "media/seg-02-wave.mp4",
+        "bytes": 11527,
+        "sha256": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567"
+      },
+      {
+        "path": "practice/seg-02-wave.png",
+        "bytes": 62065,
+        "sha256": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083"
+      },
+      {
+        "path": "subtitles/seg-02-wave.vtt",
+        "bytes": 259,
+        "sha256": "373d57df728ef6954cc08324fe01576c4dfb7922bf77ca7cf50bbc7e80113d04"
+      },
+      {
+        "path": "离线使用说明.txt",
+        "bytes": 580,
+        "sha256": "2c60968c08631e2afd9aee71f95f395b3b1c0e7e91442d0b277e1cbcec520be8"
+      }
+    ],
+    "reusedFiles": 10,
+    "updateHttpBytesInWindow": 117925,
+    "updateHttpKiB": 115.2,
+    "fullV2ZipBytes": 287825,
+    "fullV2ZipKiB": 281.1,
+    "savedVsFullPct": 60.7
+  }
+}

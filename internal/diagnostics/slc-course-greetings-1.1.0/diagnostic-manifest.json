@@ -1,0 +1,60 @@
+{
+  "schema": "slc-diagnostic-materials/1",
+  "coursewareId": "slc-course-greetings",
+  "version": "1.1.0",
+  "buildId": "slc-course-greetings-1.1.0",
+  "theme": "v2",
+  "fictional": false,
+  "jsFile": "assets/app.6b4c23b42b.js",
+  "jsSha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16",
+  "map": {
+    "file": "app.js.map",
+    "sha256": "a7e3dcf35b00e3df2c96214fc17753e8a52e6203ea873813189a840ea109a11b",
+    "bytes": 84407
+  },
+  "packageManifest": "package-manifest.json",
+  "packageDigest": "ec90b3961dbca63de644ab07809af9e108549ba210989ae8345eab467ee8feba",
+  "package": {
+    "dir": "release/slc-course-greetings-1.1.0",
+    "zip": "release/slc-course-greetings-1.1.0.zip",
+    "zipBytes": 287825,
+    "zipSha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c"
+  },
+  "segments": [
+    {
+      "segmentId": "seg-01",
+      "index": 1,
+      "title": "认识手语",
+      "mediaPath": "media/seg-01-intro.mp4",
+      "subtitlePath": "subtitles/seg-01-intro.vtt",
+      "practicePath": "practice/seg-01-intro.png"
+    },
+    {
+      "segmentId": "seg-02",
+      "index": 2,
+      "title": "挥手问好",
+      "mediaPath": "media/seg-02-wave.mp4",
+      "subtitlePath": "subtitles/seg-02-wave.vtt",
+      "practicePath": "practice/seg-02-wave.png"
+    },
+    {
+      "segmentId": "seg-03",
+      "index": 3,
+      "title": "数字一到五",
+      "mediaPath": "media/seg-03-numbers.mp4",
+      "subtitlePath": "subtitles/seg-03-numbers.vtt",
+      "practicePath": "practice/seg-03-numbers.png"
+    },
+    {
+      "segmentId": "seg-04",
+      "index": 4,
+      "title": "谢谢与再见",
+      "mediaPath": "media/seg-04-thanks.mp4",
+      "subtitlePath": "subtitles/seg-04-thanks.vtt",
+      "practicePath": "practice/seg-04-thanks.png"
+    }
+  ],
+  "bindingSig": "55d82c0c3b711b22bb2289d67840a89d1d20430568c4f4c431d851165c2417c6",
+  "boundAt": "2026-12-09T15:12:14.553Z",
+  "verifyHint": "diagnose.mjs 会核对记录中的 coursewareId/version/buildId/脚本名与本清单；不一致即判定“无法核实”。"
+}

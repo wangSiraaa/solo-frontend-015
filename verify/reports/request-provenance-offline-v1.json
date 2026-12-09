@@ -1,0 +1,134 @@
+{
+  "hosts": {
+    "127.0.0.1:8120": 24
+  },
+  "allLoopback": true,
+  "dataFromLocal": 2,
+  "mediaFromLocal": true,
+  "logSummary": {
+    "entries": 25,
+    "bytes": 404289,
+    "byPath": {
+      "/": {
+        "count": 3,
+        "bytes": 1557,
+        "statuses": {
+          "200": 3
+        }
+      },
+      "/assets/app.da60ec1b71.css": {
+        "count": 2,
+        "bytes": 22720,
+        "statuses": {
+          "200": 2
+        }
+      },
+      "/assets/app.1bb857da98.js": {
+        "count": 2,
+        "bytes": 64380,
+        "statuses": {
+          "200": 2
+        }
+      },
+      "/course-manifest.json": {
+        "count": 2,
+        "bytes": 6792,
+        "statuses": {
+          "200": 2
+        }
+      },
+      "/data/courses.json": {
+        "count": 2,
+        "bytes": 11678,
+        "statuses": {
+          "200": 2
+        }
+      },
+      "/subtitles/seg-01-intro.vtt": {
+        "count": 2,
+        "bytes": 372,
+        "statuses": {
+          "200": 2
+        }
+      },
+      "/media/seg-01-intro.mp4": {
+        "count": 2,
+        "bytes": 20288,
+        "statuses": {
+          "206": 2
+        }
+      },
+      "/practice/seg-01-intro.png": {
+        "count": 1,
+        "bytes": 60574,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/subtitles/seg-02-wave.vtt": {
+        "count": 1,
+        "bytes": 217,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/media/seg-02-wave.mp4": {
+        "count": 1,
+        "bytes": 16319,
+        "statuses": {
+          "206": 1
+        }
+      },
+      "/practice/seg-02-wave.png": {
+        "count": 1,
+        "bytes": 62596,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/subtitles/seg-03-numbers.vtt": {
+        "count": 1,
+        "bytes": 274,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/media/seg-03-numbers.mp4": {
+        "count": 1,
+        "bytes": 6741,
+        "statuses": {
+          "206": 1
+        }
+      },
+      "/practice/seg-03-numbers.png": {
+        "count": 1,
+        "bytes": 52135,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/subtitles/seg-04-thanks.vtt": {
+        "count": 1,
+        "bytes": 256,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "/media/seg-04-thanks.mp4": {
+        "count": 1,
+        "bytes": 12307,
+        "statuses": {
+          "206": 1
+        }
+      },
+      "/practice/seg-04-thanks.png": {
+        "count": 1,
+        "bytes": 65083,
+        "statuses": {
+          "200": 1
+        }
+      }
+    }
+  },
+  "note": "教室场景的课程数据、清单、视频、字幕、练习图全部来自解包目录经 127.0.0.1:8120 提供的本机请求；浏览器记录中无任何外部主机。"
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "slc-package-manifest/1",
+  "coursewareId": "slc-course-greetings",
+  "courseId": "slc-greetings",
+  "version": "1.1.0",
+  "releaseTag": "v1.1.0",
+  "channel": "public",
+  "theme": "v2",
+  "builtAt": "2026-12-08T10:30:00.000Z",
+  "buildId": "slc-course-greetings-1.1.0",
+  "packageDigest": "ec90b3961dbca63de644ab07809af9e108549ba210989ae8345eab467ee8feba",
+  "app": {
+    "script": "assets/app.6b4c23b42b.js",
+    "style": "assets/app.da60ec1b71.css",
+    "jsSha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16",
+    "cssSha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+  },
+  "mediaBytes": 280576,
+  "fileCount": 17,
+  "files": [
+    {
+      "path": "assets/app.6b4c23b42b.js",
+      "size": 32190,
+      "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+    },
+    {
+      "path": "assets/app.da60ec1b71.css",
+      "size": 11360,
+      "sha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+    },
+    {
+      "path": "data/courses.json",
+      "size": 5956,
+      "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+    },
+    {
+      "path": "index.html",
+      "size": 519,
+      "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+    },
+    {
+      "path": "media/seg-01-intro.mp4",
+      "size": 10144,
+      "sha256": "761b6b15ac83d04cb8383a1d361e442c3a3bed878bdc8278e88a7310d34bef28"
+    },
+    {
+      "path": "media/seg-02-wave.mp4",
+      "size": 11527,
+      "sha256": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567"
+    },
+    {
+      "path": "media/seg-03-numbers.mp4",
+      "size": 6741,
+      "sha256": "46b5e7c6d423818909416360f9d3ef1858b4375704f84f67d0684df7831012b8"
+    },
+    {
+      "path": "media/seg-04-thanks.mp4",
+      "size": 12307,
+      "sha256": "268ac3f3345ed60e1838720e19c6572ca96e21eb32d71b5458b79db46959f754"
+    },
+    {
+      "path": "practice/seg-01-intro.png",
+      "size": 60574,
+      "sha256": "20458ee9e961617bc2d6a237a0e59a8d21a9a08e164dac57519bf27e515c1657"
+    },
+    {
+      "path": "practice/seg-02-wave.png",
+      "size": 62065,
+      "sha256": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083"
+    },
+    {
+      "path": "practice/seg-03-numbers.png",
+      "size": 52135,
+      "sha256": "b59bc6007780dfba9a37361ee5747293d333e6f926c8d7025f18ac13bf5e025a"
+    },
+    {
+      "path": "practice/seg-04-thanks.png",
+      "size": 65083,
+      "sha256": "95ef0f7cbb9bb632d2069ace8e9fb3e5c9102ed57420b2e440a409a080a010d9"
+    },
+    {
+      "path": "subtitles/seg-01-intro.vtt",
+      "size": 186,
+      "sha256": "f902f891aa853ecc7aaf4b95243b8b855e78eb6a7cc8eda3256081016546679e"
+    },
+    {
+      "path": "subtitles/seg-02-wave.vtt",
+      "size": 259,
+      "sha256": "373d57df728ef6954cc08324fe01576c4dfb7922bf77ca7cf50bbc7e80113d04"
+    },
+    {
+      "path": "subtitles/seg-03-numbers.vtt",
+      "size": 274,
+      "sha256": "5e366de42e9c1d58ac47bb7d64b09d18883d3992b019cd6ee61d96e2e6ef2c77"
+    },
+    {
+      "path": "subtitles/seg-04-thanks.vtt",
+      "size": 256,
+      "sha256": "3eb9c1386a15ec37c4be24de460fcfad3a019ce216606f68709c818f32bd02f4"
+    },
+    {
+      "path": "离线使用说明.txt",
+      "size": 580,
+      "sha256": "2c60968c08631e2afd9aee71f95f395b3b1c0e7e91442d0b277e1cbcec520be8"
+    }
+  ],
+  "change": {
+    "segmentId": "seg-02",
+    "title": "挥手问好动作修订",
+    "note": "第 2 小节「挥手问好」改为掌心朝向自己、以手腕带动摆动，并更新字幕与练习图。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "coursewareId": "slc-course-greetings",
+  "latest": "1.1.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "zip": "downloads/slc-course-greetings-1.0.0.zip",
+      "zipBytes": 292810,
+      "zipSha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471"
+    },
+    {
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "zip": "downloads/slc-course-greetings-1.1.0.zip",
+      "zipBytes": 287825,
+      "zipSha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c"
+    }
+  ]
+}

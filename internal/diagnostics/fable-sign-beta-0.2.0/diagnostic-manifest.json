@@ -1,0 +1,33 @@
+{
+  "schema": "slc-diagnostic-materials/1",
+  "coursewareId": "fable-sign-beta",
+  "version": "0.2.0",
+  "buildId": "fable-sign-beta-0.2.0",
+  "theme": "fable",
+  "fictional": true,
+  "jsFile": "assets/app.3f6b785c7f.js",
+  "jsSha256": "3f6b785c7fe6ffbf0edc69968c4ec853a0aed0cad3b8e6b83bd9605aa1be1320",
+  "map": {
+    "file": "app.js.map",
+    "sha256": "e5f00053a58c49ccda68a25129195e518bf568c6ea595db6e42c8512874befd8",
+    "bytes": 84407
+  },
+  "packageManifest": "package-manifest.json",
+  "packageDigest": "c9f8e6a5f3aecd736d19fe516728ef6ca289f291a7fe41e0ac256ee1981e9feb",
+  "package": {
+    "dir": "fixtures/fictional/fable-b"
+  },
+  "segments": [
+    {
+      "segmentId": "fable-b-seg1",
+      "index": 1,
+      "title": "虚构课件 B · 路口通行手势",
+      "mediaPath": "media/seg1.mp4",
+      "subtitlePath": "subtitles/seg1.vtt",
+      "practicePath": "practice/seg1.png"
+    }
+  ],
+  "bindingSig": "1bde4317e16fec010f33a6334a0bc4e0640d2eae4bbd0c5b63e22710df6df549",
+  "boundAt": "2026-12-09T15:12:14.571Z",
+  "verifyHint": "diagnose.mjs 会核对记录中的 coursewareId/version/buildId/脚本名与本清单；不一致即判定“无法核实”。"
+}

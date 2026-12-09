@@ -1,0 +1,48 @@
+{
+  "schema": "slc-course-data/1",
+  "coursewareId": "fable-sign-gamma",
+  "version": "0.3.0",
+  "releaseTag": "fable-c",
+  "builtAt": "2026-12-01T00:00:00.000Z",
+  "course": {
+    "courseId": "fable-sign-gamma",
+    "series": "虚构课件（测试夹具）",
+    "lessonNo": 0,
+    "title": "虚构课件 C · 天气表达",
+    "subtitle": "用于核对播放器通用性与排障换包的虚构课件 C。",
+    "summary": "用于核对播放器通用性与排障换包的虚构课件 C。",
+    "audience": "自动化核对 / 排障换包测试",
+    "durationMinutes": 1,
+    "segmentCount": 1,
+    "segments": [
+      {
+        "id": "fable-c-seg1",
+        "index": 1,
+        "code": "FABLE-C",
+        "title": "天气表达",
+        "short": "用于核对播放器通用性与排障换包的虚构课件 C。",
+        "durationSec": 1.8,
+        "video": "media/seg1.mp4",
+        "subtitles": "subtitles/seg1.vtt",
+        "practiceImage": "practice/seg1.png",
+        "cues": [
+          {
+            "start": 0.1,
+            "end": 1,
+            "text": "虚构课件 C：晴天与下雨的手语"
+          },
+          {
+            "start": 1.05,
+            "end": 1.75,
+            "text": "画面为紫色，角标 FABLE-C · 0.3"
+          }
+        ],
+        "prompts": [
+          "虚构提示 C1：请确认这是 FABLE-C 课件",
+          "虚构提示 C2：这是第三个别包排障材料来源"
+        ],
+        "practiceCaption": "虚构课件 C 的练习图，配色为紫色。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+✅ 核验通过：排障材料与失败记录绑定一致（课件标识/版本/构建号/脚本全部匹配，map 哈希完好）。
+
+课件产物：slc-course-greetings @ 1.0.0（build slc-course-greetings-1.0.0）
+  解包产物：release/slc-course-greetings-1.0.0
+  发布 zip：release/slc-course-greetings-1.0.0.zip  sha256:c9d1fbbdb2b91da566ea997c…
+故障分段：seg-03「数字一到五」
+  期望媒体：media/seg-03-numbers.mp4
+  浏览器错误：4 MEDIA_ERR_SRC_NOT_SUPPORTED
+  媒体探测：HTTP 404 Not Found
+  缺失判定：★ 文件缺失 ★ verify/tmp/incident-v1/media/seg-03-numbers.mp4
+    清单期望 sha256:46b5e7c6d423818909416360f9d3ef1858b4375704f84f67d0684df7831012b8
+
+异常在原工程中的位置（source map 还原）：
+  - src/app/report.js:32:14  in ue   (生成位置 app.1bb857da98.js:1:5736)
+  - src/app/report.js:76:11  in stackNow   (生成位置 app.1bb857da98.js:1:6732)
+  - src/app/player-controller.js:156:22  in capturePlaybackFailure   (生成位置 app.1bb857da98.js:4:2888)
+
+处置建议：按上述分段从对应课件产物重新补齐/重发该媒体文件，并核对教师本地包的 packageDigest；
+          若教师使用的是半途更新的暂存目录，应放弃暂存、继续使用完整旧包或等新版全部文件校验通过后再切换。

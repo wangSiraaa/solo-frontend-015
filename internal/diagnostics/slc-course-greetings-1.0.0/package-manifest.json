@@ -1,0 +1,108 @@
+{
+  "schema": "slc-package-manifest/1",
+  "coursewareId": "slc-course-greetings",
+  "courseId": "slc-greetings",
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
+  "channel": "public",
+  "theme": "v1",
+  "builtAt": "2026-11-20T09:00:00.000Z",
+  "buildId": "slc-course-greetings-1.0.0",
+  "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+  "app": {
+    "script": "assets/app.1bb857da98.js",
+    "style": "assets/app.da60ec1b71.css",
+    "jsSha256": "1bb857da98a6930f93307ba17bee73d579d16a83da143364306a238f0fa04ef1",
+    "cssSha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+  },
+  "mediaBytes": 285899,
+  "fileCount": 17,
+  "files": [
+    {
+      "path": "assets/app.1bb857da98.js",
+      "size": 32190,
+      "sha256": "1bb857da98a6930f93307ba17bee73d579d16a83da143364306a238f0fa04ef1"
+    },
+    {
+      "path": "assets/app.da60ec1b71.css",
+      "size": 11360,
+      "sha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+    },
+    {
+      "path": "data/courses.json",
+      "size": 5839,
+      "sha256": "769d6a08d094fb3579549b5b73b01f91532f1f52d824c3d2fd77f1ccbea42b0e"
+    },
+    {
+      "path": "index.html",
+      "size": 519,
+      "sha256": "a5c81c69afe7c0e6ec78000b5185d9822ee03ff83981f594cad29605ba004309"
+    },
+    {
+      "path": "media/seg-01-intro.mp4",
+      "size": 10144,
+      "sha256": "761b6b15ac83d04cb8383a1d361e442c3a3bed878bdc8278e88a7310d34bef28"
+    },
+    {
+      "path": "media/seg-02-wave.mp4",
+      "size": 16319,
+      "sha256": "004e29e399b40be3fbb56122a29eb74ef4dcf2cfcc72021f09bd0a1651bd1a62"
+    },
+    {
+      "path": "media/seg-03-numbers.mp4",
+      "size": 6741,
+      "sha256": "46b5e7c6d423818909416360f9d3ef1858b4375704f84f67d0684df7831012b8"
+    },
+    {
+      "path": "media/seg-04-thanks.mp4",
+      "size": 12307,
+      "sha256": "268ac3f3345ed60e1838720e19c6572ca96e21eb32d71b5458b79db46959f754"
+    },
+    {
+      "path": "practice/seg-01-intro.png",
+      "size": 60574,
+      "sha256": "20458ee9e961617bc2d6a237a0e59a8d21a9a08e164dac57519bf27e515c1657"
+    },
+    {
+      "path": "practice/seg-02-wave.png",
+      "size": 62596,
+      "sha256": "a86043d0a4b636d58f53955da911770f51761b7b5a5f679c0861ac038c3a7051"
+    },
+    {
+      "path": "practice/seg-03-numbers.png",
+      "size": 52135,
+      "sha256": "b59bc6007780dfba9a37361ee5747293d333e6f926c8d7025f18ac13bf5e025a"
+    },
+    {
+      "path": "practice/seg-04-thanks.png",
+      "size": 65083,
+      "sha256": "95ef0f7cbb9bb632d2069ace8e9fb3e5c9102ed57420b2e440a409a080a010d9"
+    },
+    {
+      "path": "subtitles/seg-01-intro.vtt",
+      "size": 186,
+      "sha256": "f902f891aa853ecc7aaf4b95243b8b855e78eb6a7cc8eda3256081016546679e"
+    },
+    {
+      "path": "subtitles/seg-02-wave.vtt",
+      "size": 217,
+      "sha256": "db77bd07358c5fb20aa8022651478227859df09c58c7091e7c8e81695ea382e9"
+    },
+    {
+      "path": "subtitles/seg-03-numbers.vtt",
+      "size": 274,
+      "sha256": "5e366de42e9c1d58ac47bb7d64b09d18883d3992b019cd6ee61d96e2e6ef2c77"
+    },
+    {
+      "path": "subtitles/seg-04-thanks.vtt",
+      "size": 256,
+      "sha256": "3eb9c1386a15ec37c4be24de460fcfad3a019ce216606f68709c818f32bd02f4"
+    },
+    {
+      "path": "离线使用说明.txt",
+      "size": 580,
+      "sha256": "2cf0474b4f4907adf6c72243dc7a7d361132baf1ace36648a856a5988fbcc39f"
+    }
+  ],
+  "change": null
+}

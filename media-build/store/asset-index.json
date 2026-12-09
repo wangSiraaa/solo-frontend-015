@@ -1,0 +1,16 @@
+{
+  "videos": {
+    "seg-01-intro": "media-build/store/seg-01-intro.mp4",
+    "seg-02-wave__1.0.0": "media-build/store/seg-02-wave__1.0.0.mp4",
+    "seg-03-numbers": "media-build/store/seg-03-numbers.mp4",
+    "seg-04-thanks": "media-build/store/seg-04-thanks.mp4",
+    "seg-02-wave__1.1.0": "media-build/store/seg-02-wave__1.1.0.mp4"
+  },
+  "practices": {
+    "seg-01-intro": "media-build/store/seg-01-intro.png",
+    "seg-02-wave__1.0.0": "media-build/store/seg-02-wave__1.0.0.png",
+    "seg-03-numbers": "media-build/store/seg-03-numbers.png",
+    "seg-04-thanks": "media-build/store/seg-04-thanks.png",
+    "seg-02-wave__1.1.0": "media-build/store/seg-02-wave__1.1.0.png"
+  }
+}

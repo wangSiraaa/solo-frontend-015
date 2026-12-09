@@ -1,0 +1,42 @@
+{
+  "zips": {
+    "v1": {
+      "label": "v1.zip",
+      "entryCount": 18,
+      "pathViolations": [],
+      "clean": true
+    },
+    "v2": {
+      "label": "v2.zip",
+      "entryCount": 18,
+      "pathViolations": [],
+      "clean": true
+    }
+  },
+  "trees": {
+    "v1": {
+      "label": "classroom-v1",
+      "root": "/workspace/verify/tmp/classroom-v1",
+      "fileCount": 18,
+      "pathViolations": [],
+      "contentViolations": [],
+      "clean": true
+    },
+    "v2": {
+      "label": "classroom-v2",
+      "root": "/workspace/verify/tmp/classroom-v2",
+      "fileCount": 18,
+      "pathViolations": [],
+      "contentViolations": [],
+      "clean": true
+    },
+    "site": {
+      "label": "site",
+      "root": "/workspace/site",
+      "fileCount": 60,
+      "pathViolations": [],
+      "contentViolations": [],
+      "clean": true
+    }
+  }
+}

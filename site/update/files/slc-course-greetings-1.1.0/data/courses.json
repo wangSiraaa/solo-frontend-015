@@ -1,0 +1,159 @@
+{
+  "schema": "slc-course-data/1",
+  "coursewareId": "slc-course-greetings",
+  "version": "1.1.0",
+  "releaseTag": "v1.1.0",
+  "builtAt": "2026-12-08T10:30:00.000Z",
+  "course": {
+    "courseId": "slc-greetings",
+    "series": "手语公开课",
+    "lessonNo": 1,
+    "title": "你好，手语",
+    "subtitle": "问候与介绍 · 社区零基础第一课",
+    "summary": "面向社区零基础学员的第一节手语公开课：认识手语、挥手问好、数字一到五、谢谢与再见。每一分段包含分段视频、文字提示与练习图，可在线学习，也可下载完整教学包在无网络教室使用。",
+    "audience": "社区学员、带班教师与志愿者",
+    "durationMinutes": 6,
+    "segmentCount": 4,
+    "segments": [
+      {
+        "id": "seg-01",
+        "index": 1,
+        "code": "S01",
+        "title": "认识手语",
+        "short": "手语是什么",
+        "durationSec": 2.4,
+        "video": "media/seg-01-intro.mp4",
+        "subtitles": "subtitles/seg-01-intro.vtt",
+        "practiceImage": "practice/seg-01-intro.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1.15,
+            "text": "手语是用手形、表情和动作表达意思的语言"
+          },
+          {
+            "start": 1.2,
+            "end": 2.35,
+            "text": "放松双肩，双手自然抬到胸前，我们开始"
+          }
+        ],
+        "prompts": [
+          "坐正或站稳，双肩自然下沉，不要耸肩",
+          "双手放松，手指自然舒展，抬到胸前约 20 厘米",
+          "眼睛看着对方，先给一个微笑",
+          "本节课每个动作都先看示范，再跟着练习三遍"
+        ],
+        "practiceTitle": "练习图 1 · 自然手型与站姿",
+        "practiceCaption": "要点：肩放松、手舒展、目光平视；对照图中手型，保持 5 秒后放松，重复 3 次。"
+      },
+      {
+        "id": "seg-02",
+        "index": 2,
+        "code": "S02",
+        "title": "挥手问好",
+        "short": "你好的手语",
+        "durationSec": 3,
+        "video": "media/seg-02-wave.mp4",
+        "subtitles": "subtitles/seg-02-wave.vtt",
+        "practiceImage": "practice/seg-02-wave.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1,
+            "text": "第二个动作：挥手问好（修订版）"
+          },
+          {
+            "start": 1.05,
+            "end": 2,
+            "text": "手掌张开，掌心朝向自己，指尖朝上"
+          },
+          {
+            "start": 2.05,
+            "end": 2.95,
+            "text": "以手腕带动，左右轻摆三次，幅度小而清晰"
+          }
+        ],
+        "prompts": [
+          "右手抬起至头部侧前方，手掌自然张开、五指并拢",
+          "掌心朝向自己（与面部大致相对），手腕放松",
+          "以手腕为轴带动手掌，左右轻摆三次",
+          "动作幅度小、节奏清晰，保持微笑与目光接触"
+        ],
+        "practiceTitle": "练习图 2（v1.1 修订）· 掌心朝己、手腕带动",
+        "practiceCaption": "新版动作要领：掌心朝向自己，以手腕带动轻摆。若与教师演示不一致，请核对课件标识是否为 1.1.0。"
+      },
+      {
+        "id": "seg-03",
+        "index": 3,
+        "code": "S03",
+        "title": "数字一到五",
+        "short": "用手指数数",
+        "durationSec": 3,
+        "video": "media/seg-03-numbers.mp4",
+        "subtitles": "subtitles/seg-03-numbers.vtt",
+        "practiceImage": "practice/seg-03-numbers.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1,
+            "text": "第三个动作：用手指表示数字一到五"
+          },
+          {
+            "start": 1.05,
+            "end": 2,
+            "text": "一伸食指，二伸食指和中指，三、四依次展开"
+          },
+          {
+            "start": 2.05,
+            "end": 2.95,
+            "text": "五指完全张开就是五，指尖朝上、掌心向前"
+          }
+        ],
+        "prompts": [
+          "握拳后依次伸出手指，每个数字保持 2 秒",
+          "一：食指伸直，其余四指握拳",
+          "二：食指与中指伸直分开；三：加无名指",
+          "四：伸出四指；五：五指全部张开"
+        ],
+        "practiceTitle": "练习图 3 · 数字 1—5 手型",
+        "practiceCaption": "要点：手指伸直、数量清楚；对照图中五种手型，从一到五连续做两遍。"
+      },
+      {
+        "id": "seg-04",
+        "index": 4,
+        "code": "S04",
+        "title": "谢谢与再见",
+        "short": "礼貌收尾",
+        "durationSec": 2.6,
+        "video": "media/seg-04-thanks.mp4",
+        "subtitles": "subtitles/seg-04-thanks.vtt",
+        "practiceImage": "practice/seg-04-thanks.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1.1,
+            "text": "最后学两个礼貌动作：谢谢、再见"
+          },
+          {
+            "start": 1.15,
+            "end": 2,
+            "text": "谢谢：手握空拳，拇指伸出，从下巴向前轻送"
+          },
+          {
+            "start": 2.05,
+            "end": 2.55,
+            "text": "再见：抬手张开手掌，左右摆动"
+          }
+        ],
+        "prompts": [
+          "谢谢：右手握拳、拇指伸出，指尖贴在下巴下方",
+          "拇指与手腕一起向前轻送两下，同时点头微笑",
+          "再见：右手抬到头侧，手掌张开左右摆动",
+          "完整串联：问好 → 数字 → 谢谢 → 再见，连续练习一遍"
+        ],
+        "practiceTitle": "练习图 4 · 谢谢与再见",
+        "practiceCaption": "要点：谢谢动作从下巴向前送出；再见与第 2 小节挥手一致。完成后把四个分段连贯表演一次。"
+      }
+    ]
+  }
+}

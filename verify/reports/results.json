@@ -1,0 +1,1543 @@
+{
+  "startedAt": "2026-12-09T15:18:58.753Z",
+  "checks": [
+    {
+      "id": "SIZE-1",
+      "name": "每版合成媒体 ≤ 2 MiB",
+      "ok": true,
+      "detail": {
+        "v1MediaKiB": 279.2,
+        "v2MediaKiB": 274
+      }
+    },
+    {
+      "id": "SIZE-2",
+      "name": "完整教学包 ≤ 4 MiB",
+      "ok": true,
+      "detail": {
+        "v1ZipKiB": 285.9,
+        "v2ZipKiB": 281.1
+      }
+    },
+    {
+      "id": "DL-1",
+      "name": "下载响应 200 且为 application/zip + attachment",
+      "ok": true,
+      "detail": {
+        "v1": {
+          "url": "http://127.0.0.1:8110/downloads/slc-course-greetings-1.0.0.zip",
+          "status": 200,
+          "ms": 307,
+          "contentType": "application/zip",
+          "contentDisposition": "attachment; filename=\"slc-course-greetings-1.0.0.zip\"",
+          "contentLength": 292810,
+          "bodyBytes": 292810,
+          "sha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471",
+          "matchesArtifact": true,
+          "magic": "PK"
+        },
+        "v2": {
+          "url": "http://127.0.0.1:8110/downloads/slc-course-greetings-1.1.0.zip",
+          "status": 200,
+          "ms": 99,
+          "contentType": "application/zip",
+          "contentDisposition": "attachment; filename=\"slc-course-greetings-1.1.0.zip\"",
+          "contentLength": 287825,
+          "bodyBytes": 287825,
+          "sha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c",
+          "matchesArtifact": true,
+          "magic": "PK"
+        }
+      }
+    },
+    {
+      "id": "DL-2",
+      "name": "下载响应体与发布 zip 逐字节一致",
+      "ok": true,
+      "detail": {
+        "v1": true,
+        "v2": true
+      }
+    },
+    {
+      "id": "SCOPE-ZIP-v1",
+      "name": "v1 zip 条目无源码/排障/映射材料",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "SCOPE-TREE-v1",
+      "name": "v1 解包内容无构建前源码/排障材料/sourcemap 引用",
+      "ok": true,
+      "detail": {
+        "path": [],
+        "content": []
+      }
+    },
+    {
+      "id": "SCOPE-ZIP-v2",
+      "name": "v2 zip 条目无源码/排障/映射材料",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "SCOPE-TREE-v2",
+      "name": "v2 解包内容无构建前源码/排障材料/sourcemap 引用",
+      "ok": true,
+      "detail": {
+        "path": [],
+        "content": []
+      }
+    },
+    {
+      "id": "SCOPE-SITE",
+      "name": "公开网站 site/ 无源码/排障/map",
+      "ok": true,
+      "detail": {
+        "path": [],
+        "content": []
+      }
+    },
+    {
+      "id": "SCOPE-HTTP",
+      "name": "公开服务器不提供源码/排障/map（均 404）",
+      "ok": true,
+      "detail": {
+        "/internal/registry.json": 404,
+        "/src/app/main.js": 404,
+        "/internal/diagnostics/slc-course-greetings-1.0.0/app.js.map": 404,
+        "/assets/app.d23cd1a615.js.map": 404,
+        "/../package.json": 404
+      }
+    },
+    {
+      "id": "DL-CHROME",
+      "name": "Chrome 离线页点击下载得到正确 zip（文件名+哈希）",
+      "ok": true,
+      "detail": {
+        "suggested": "slc-course-greetings-1.0.0.zip",
+        "sha": "c9d1fbbdb2b91da5",
+        "errors": []
+      }
+    },
+    {
+      "id": "PERF-SCRIPT",
+      "name": "初访到分段可选只加载脚本正文 ≤ 180 KiB",
+      "ok": true,
+      "detail": {
+        "catalogWallMs": 439,
+        "segmentListWallMs": 580,
+        "segmentListInPageMs": 474,
+        "scriptBytesFromTiming": 32190,
+        "scriptKiB": 31.4,
+        "scriptCount": 4,
+        "jsFile": "assets/app.6b4c23b42b.js",
+        "jsDiskBytes": 32190,
+        "jsDiskKiB": 31.4,
+        "budgetKiB": 180
+      }
+    },
+    {
+      "id": "ONLINE-NAV",
+      "name": "根路径选课→分段列表可用",
+      "ok": true,
+      "detail": {
+        "catalogWallMs": 439,
+        "segmentListWallMs": 580
+      }
+    },
+    {
+      "id": "ONLINE-FLOW",
+      "name": "根路径 4 个分段均真实播放并完成视频/提示/练习顺序",
+      "ok": true,
+      "detail": [
+        {
+          "id": "seg-01",
+          "playingMs": 3693
+        },
+        {
+          "id": "seg-02",
+          "playingMs": 8035
+        },
+        {
+          "id": "seg-03",
+          "playingMs": 14134
+        },
+        {
+          "id": "seg-04",
+          "playingMs": 17997
+        }
+      ]
+    },
+    {
+      "id": "ONLINE-SEG02-CUE",
+      "name": "在线 v1.1 第 2 段可见字幕为修订文案",
+      "ok": true,
+      "detail": [
+        {
+          "expected": "第二个动作：挥手问好（修订版）",
+          "observed": "第二个动作：挥手问好（修订版）",
+          "match": true
+        },
+        {
+          "expected": "手掌张开，掌心朝向自己，指尖朝上",
+          "observed": "手掌张开，掌心朝向自己，指尖朝上",
+          "match": true
+        },
+        {
+          "expected": "以手腕带动，左右轻摆三次，幅度小而清晰",
+          "observed": "以手腕带动，左右轻摆三次，幅度小而清晰",
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "PREFIX-FLOW",
+      "name": "带路径前缀 /slc 下选课→分段→视频/提示/练习走通",
+      "ok": true,
+      "detail": {
+        "playingMs": 4016,
+        "allPrefixed": true
+      }
+    },
+    {
+      "id": "PREFIX-URL",
+      "name": "前缀场景所有请求都在 /slc/ 下且为本机",
+      "ok": true,
+      "detail": [
+        "/slc/",
+        "/slc/assets/app.6b4c23b42b.js",
+        "/slc/assets/app.da60ec1b71.css",
+        "/slc/course-manifest.json",
+        "/slc/data/courses.json",
+        "/slc/subtitles/seg-01-intro.vtt",
+        "/slc/media/seg-01-intro.mp4",
+        "/slc/practice/seg-01-intro.png",
+        "/slc/subtitles/seg-02-wave.vtt",
+        "/slc/media/seg-02-wave.mp4"
+      ]
+    },
+    {
+      "id": "TTP-OFFLINE",
+      "name": "打开可用包到第一段实际可播放（playing）有实测时间",
+      "ok": true,
+      "detail": {
+        "nodeWallMs": 751,
+        "firstCanPlayInPageMs": 634,
+        "firstPlayingInPageMs": 688
+      }
+    },
+    {
+      "id": "OFFLINE-V1-FLOW",
+      "name": "下载包解包后全新会话无网上完 4 段",
+      "ok": true,
+      "detail": [
+        "seg-01",
+        "seg-02",
+        "seg-03",
+        "seg-04"
+      ]
+    },
+    {
+      "id": "PROVENANCE",
+      "name": "教室场景数据来自解包包的本机请求（data/manifest/media 均 200，无外部主机）",
+      "ok": true,
+      "detail": {
+        "hosts": {
+          "127.0.0.1:8120": 24
+        },
+        "dataPaths": [
+          "/data/courses.json",
+          "/course-manifest.json"
+        ],
+        "mediaCount": 4
+      }
+    },
+    {
+      "id": "IDENTITY-DIFF",
+      "name": "同名 seg-02 在两包中：课件标识/画面指纹/字幕/练习全部可区分",
+      "ok": true,
+      "detail": {
+        "version": true,
+        "buildId": true,
+        "script": true,
+        "frameFp": true,
+        "practiceFp": true,
+        "videoBytes": true,
+        "practiceBytes": true,
+        "captionText": true,
+        "v1HasOldWording": true,
+        "v2HasNewWording": true
+      }
+    },
+    {
+      "id": "DELTA-CONTENT",
+      "name": "仅第 2 小节材料变化，其余分段媒体逐字节相同",
+      "ok": true,
+      "detail": {
+        "sameNameVideoV1": "004e29e399b40be3fbb56122a29eb74ef4dcf2cfcc72021f09bd0a1651bd1a62",
+        "sameNameVideoV2": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567",
+        "seg02VideoDifferent": true,
+        "practiceV1": "a86043d0a4b636d58f53955da911770f51761b7b5a5f679c0861ac038c3a7051",
+        "practiceV2": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083",
+        "seg02PracticeDifferent": true,
+        "unchangedSeg01VideoSame": true,
+        "unchangedSeg03VideoSame": true,
+        "unchangedSeg04VideoSame": true,
+        "unchangedSeg01PracticeSame": true
+      }
+    },
+    {
+      "id": "UPDATE-ABORT",
+      "name": "新版下载中断时更新器非零退出并报告中断",
+      "ok": true,
+      "detail": {
+        "exit": 10,
+        "bytes": 38665
+      }
+    },
+    {
+      "id": "UPDATE-OLD-INTACT",
+      "name": "中断后教师旧版 v1 清单与 seg-02 媒体哈希不变",
+      "ok": true,
+      "detail": {
+        "version": "1.0.0"
+      }
+    },
+    {
+      "id": "UPDATE-OLD-PLAY",
+      "name": "中断后 Chrome 中旧版 seg-02 仍可播放且画面/练习指纹不变",
+      "ok": true,
+      "detail": {
+        "playingMs": 2481,
+        "segmentId": "seg-02",
+        "frameFp": "47a7761a",
+        "expectedFp": "47a7761a",
+        "fpMatch": true,
+        "practiceFp": "0d96248d",
+        "expectedPracticeFp": "0d96248d",
+        "pfMatch": true,
+        "version": "1.0.0"
+      }
+    },
+    {
+      "id": "UPDATE-OK",
+      "name": "新版材料到齐后增量更新成功且全部哈希校验通过",
+      "ok": true,
+      "detail": {
+        "transferredBytes": 113096,
+        "files": [
+          "assets/app.6b4c23b42b.js",
+          "data/courses.json",
+          "index.html",
+          "media/seg-02-wave.mp4",
+          "practice/seg-02-wave.png",
+          "subtitles/seg-02-wave.vtt",
+          "离线使用说明.txt"
+        ],
+        "reused": 10
+      }
+    },
+    {
+      "id": "UPDATE-DELTA-SIZE",
+      "name": "一小节变更的增量传输量显著小于整包",
+      "ok": true,
+      "detail": {
+        "deltaPayloadBytes": 113096,
+        "deltaPayloadKiB": 110.4,
+        "changedFiles": [
+          {
+            "path": "assets/app.6b4c23b42b.js",
+            "bytes": 32190,
+            "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+          },
+          {
+            "path": "data/courses.json",
+            "bytes": 5956,
+            "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+          },
+          {
+            "path": "index.html",
+            "bytes": 519,
+            "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+          },
+          {
+            "path": "media/seg-02-wave.mp4",
+            "bytes": 11527,
+            "sha256": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567"
+          },
+          {
+            "path": "practice/seg-02-wave.png",
+            "bytes": 62065,
+            "sha256": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083"
+          },
+          {
+            "path": "subtitles/seg-02-wave.vtt",
+            "bytes": 259,
+            "sha256": "373d57df728ef6954cc08324fe01576c4dfb7922bf77ca7cf50bbc7e80113d04"
+          },
+          {
+            "path": "离线使用说明.txt",
+            "bytes": 580,
+            "sha256": "2c60968c08631e2afd9aee71f95f395b3b1c0e7e91442d0b277e1cbcec520be8"
+          }
+        ],
+        "reusedFiles": 10,
+        "updateHttpBytesInWindow": 117925,
+        "updateHttpKiB": 115.2,
+        "fullV2ZipBytes": 287825,
+        "fullV2ZipKiB": 281.1,
+        "savedVsFullPct": 60.7
+      }
+    },
+    {
+      "id": "UPDATE-NEW-PLAY",
+      "name": "更新到齐后的 v1.1.0 安装目录可播放且画面与发布 v2 一致",
+      "ok": true,
+      "detail": {
+        "version": "1.1.0",
+        "frameFp": "c3cb33e2",
+        "publishedV2Fp": "c3cb33e2",
+        "fpMatch": true,
+        "manifestOk": true,
+        "mediaShaOk": true
+      }
+    },
+    {
+      "id": "INCIDENT-REAL",
+      "name": "Chrome 对缺段包产生真实失败记录（含错误码/404 探测/真实堆栈）并归档",
+      "ok": true,
+      "detail": {
+        "recordId": "inc-20261209T15202-4c8f0c",
+        "recordPath": "internal/incidents/playback-failure-inc-20261209T15202-4c8f0c.json",
+        "segmentId": "seg-03",
+        "mediaError": {
+          "code": 4,
+          "name": "MEDIA_ERR_SRC_NOT_SUPPORTED",
+          "message": "MEDIA_ELEMENT_ERROR: Format error"
+        },
+        "httpProbe": {
+          "ok": false,
+          "status": 404,
+          "statusText": "Not Found",
+          "ms": 101
+        },
+        "missing404": true,
+        "stackHasBundle": true
+      }
+    },
+    {
+      "id": "DIAG-OK",
+      "name": "正确排障材料核验通过：查出 seg-03 缺失且堆栈还原到原工程",
+      "ok": true,
+      "detail": {
+        "exit": 0,
+        "artifact": "missing",
+        "origin": [
+          "src/app/report.js",
+          "src/app/report.js",
+          "src/app/player-controller.js"
+        ]
+      }
+    },
+    {
+      "id": "DIAG-SWAP-slc-course-greetings-1.1.0",
+      "name": "换上别包材料 slc-course-greetings-1.1.0 提示无法核实",
+      "ok": true,
+      "detail": {
+        "exit": 2,
+        "reasons": [
+          "版本不一致：记录=1.0.0，材料=1.1.0",
+          "构建号不一致：记录=slc-course-greetings-1.0.0，材料=slc-course-greetings-1.1.0"
+        ]
+      }
+    },
+    {
+      "id": "DIAG-SWAP-fable-sign-alpha-0.1.0",
+      "name": "换上别包材料 fable-sign-alpha-0.1.0 提示无法核实",
+      "ok": true,
+      "detail": {
+        "exit": 2,
+        "reasons": [
+          "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+          "版本不一致：记录=1.0.0，材料=0.1.0"
+        ]
+      }
+    },
+    {
+      "id": "DIAG-SWAP-fable-sign-beta-0.2.0",
+      "name": "换上别包材料 fable-sign-beta-0.2.0 提示无法核实",
+      "ok": true,
+      "detail": {
+        "exit": 2,
+        "reasons": [
+          "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-beta",
+          "版本不一致：记录=1.0.0，材料=0.2.0"
+        ]
+      }
+    },
+    {
+      "id": "DIAG-SWAP-fable-sign-gamma-0.3.0",
+      "name": "换上别包材料 fable-sign-gamma-0.3.0 提示无法核实",
+      "ok": true,
+      "detail": {
+        "exit": 2,
+        "reasons": [
+          "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-gamma",
+          "版本不一致：记录=1.0.0，材料=0.3.0"
+        ]
+      }
+    },
+    {
+      "id": "DIAG-DIR-SWAP",
+      "name": "固定材料目录：换别包→无法核实；换回正确→仍可查",
+      "ok": true,
+      "detail": [
+        {
+          "step": "放入正确材料",
+          "exit": 0,
+          "ok": true
+        },
+        {
+          "step": "换上 fable-a 材料",
+          "exit": 2,
+          "ok": true,
+          "reasons": [
+            "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+            "版本不一致：记录=1.0.0，材料=0.1.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-alpha-0.1.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.b10ef3eb13.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.b10ef3eb13.js"
+          ]
+        },
+        {
+          "step": "换回正确材料",
+          "exit": 0,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "DIAG-MATRIX-SCRIPT",
+      "name": "verify-swap-matrix 全矩阵通过",
+      "ok": true,
+      "detail": "✅ 换包核验行为符合预期：别包材料均提示无法核实，正确材料可查。"
+    },
+    {
+      "id": "FABLES",
+      "name": "三段虚构课件均在 Chrome 中完整可学，标识/画面/练习指纹各自不同且无错误",
+      "ok": true,
+      "detail": [
+        {
+          "dir": "fable-a",
+          "badge": "fable-sign-alpha · 0.1.0",
+          "frameFp": "1872942d",
+          "practiceFp": "2a73dc01",
+          "cues": 2,
+          "errs": 0
+        },
+        {
+          "dir": "fable-b",
+          "badge": "fable-sign-beta · 0.2.0",
+          "frameFp": "e9b2ed42",
+          "practiceFp": "cb401930",
+          "cues": 2,
+          "errs": 0
+        },
+        {
+          "dir": "fable-c",
+          "badge": "fable-sign-gamma · 0.3.0",
+          "frameFp": "c8b6706f",
+          "practiceFp": "7637b7ca",
+          "cues": 2,
+          "errs": 0
+        }
+      ]
+    },
+    {
+      "id": "NO-PAGE-ERRORS",
+      "name": "正常场景浏览器控制台/页面无未捕获错误",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "metrics": {
+    "packageSizes": {
+      "v1ZipKiB": 285.9,
+      "v2ZipKiB": 281.1,
+      "v1MediaKiB": 279.2,
+      "v2MediaKiB": 274,
+      "limits": {
+        "mediaPerVersionMiB": 2,
+        "packageMiB": 4,
+        "scriptFirstVisitKiB": 180
+      }
+    },
+    "onlineFirstVisit": {
+      "catalogWallMs": 439,
+      "segmentListWallMs": 580,
+      "segmentListInPageMs": 474,
+      "scriptBytesFromTiming": 32190,
+      "scriptKiB": 31.4,
+      "scriptCount": 4,
+      "jsFile": "assets/app.6b4c23b42b.js",
+      "jsDiskBytes": 32190,
+      "jsDiskKiB": 31.4,
+      "budgetKiB": 180
+    },
+    "offlineV1Ttp": {
+      "nodeWallMs": 751,
+      "firstCanPlayInPageMs": 634,
+      "firstPlayingInPageMs": 688
+    },
+    "updateTransfer": {
+      "deltaPayloadBytes": 113096,
+      "deltaPayloadKiB": 110.4,
+      "changedFiles": [
+        {
+          "path": "assets/app.6b4c23b42b.js",
+          "bytes": 32190,
+          "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+        },
+        {
+          "path": "data/courses.json",
+          "bytes": 5956,
+          "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+        },
+        {
+          "path": "index.html",
+          "bytes": 519,
+          "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+        },
+        {
+          "path": "media/seg-02-wave.mp4",
+          "bytes": 11527,
+          "sha256": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567"
+        },
+        {
+          "path": "practice/seg-02-wave.png",
+          "bytes": 62065,
+          "sha256": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083"
+        },
+        {
+          "path": "subtitles/seg-02-wave.vtt",
+          "bytes": 259,
+          "sha256": "373d57df728ef6954cc08324fe01576c4dfb7922bf77ca7cf50bbc7e80113d04"
+        },
+        {
+          "path": "离线使用说明.txt",
+          "bytes": 580,
+          "sha256": "2c60968c08631e2afd9aee71f95f395b3b1c0e7e91442d0b277e1cbcec520be8"
+        }
+      ],
+      "reusedFiles": 10,
+      "updateHttpBytesInWindow": 117925,
+      "updateHttpKiB": 115.2,
+      "fullV2ZipBytes": 287825,
+      "fullV2ZipKiB": 281.1,
+      "savedVsFullPct": 60.7
+    }
+  },
+  "scenarios": {
+    "downloadResponses": {
+      "v1": {
+        "url": "http://127.0.0.1:8110/downloads/slc-course-greetings-1.0.0.zip",
+        "status": 200,
+        "ms": 307,
+        "contentType": "application/zip",
+        "contentDisposition": "attachment; filename=\"slc-course-greetings-1.0.0.zip\"",
+        "contentLength": 292810,
+        "bodyBytes": 292810,
+        "sha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471",
+        "matchesArtifact": true,
+        "magic": "PK"
+      },
+      "v2": {
+        "url": "http://127.0.0.1:8110/downloads/slc-course-greetings-1.1.0.zip",
+        "status": 200,
+        "ms": 99,
+        "contentType": "application/zip",
+        "contentDisposition": "attachment; filename=\"slc-course-greetings-1.1.0.zip\"",
+        "contentLength": 287825,
+        "bodyBytes": 287825,
+        "sha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c",
+        "matchesArtifact": true,
+        "magic": "PK"
+      }
+    },
+    "zipEntries_v1": [
+      "course-manifest.json",
+      "index.html",
+      "离线使用说明.txt",
+      "assets/app.1bb857da98.js",
+      "assets/app.da60ec1b71.css",
+      "data/courses.json",
+      "media/seg-01-intro.mp4",
+      "media/seg-02-wave.mp4",
+      "media/seg-03-numbers.mp4",
+      "media/seg-04-thanks.mp4",
+      "practice/seg-01-intro.png",
+      "practice/seg-02-wave.png",
+      "practice/seg-03-numbers.png",
+      "practice/seg-04-thanks.png",
+      "subtitles/seg-01-intro.vtt",
+      "subtitles/seg-02-wave.vtt",
+      "subtitles/seg-03-numbers.vtt",
+      "subtitles/seg-04-thanks.vtt"
+    ],
+    "zipEntries_v2": [
+      "course-manifest.json",
+      "index.html",
+      "离线使用说明.txt",
+      "assets/app.6b4c23b42b.js",
+      "assets/app.da60ec1b71.css",
+      "data/courses.json",
+      "media/seg-01-intro.mp4",
+      "media/seg-02-wave.mp4",
+      "media/seg-03-numbers.mp4",
+      "media/seg-04-thanks.mp4",
+      "practice/seg-01-intro.png",
+      "practice/seg-02-wave.png",
+      "practice/seg-03-numbers.png",
+      "practice/seg-04-thanks.png",
+      "subtitles/seg-01-intro.vtt",
+      "subtitles/seg-02-wave.vtt",
+      "subtitles/seg-03-numbers.vtt",
+      "subtitles/seg-04-thanks.vtt"
+    ],
+    "courseSegments": [
+      {
+        "id": "seg-01",
+        "index": 1,
+        "code": "S01",
+        "title": "认识手语",
+        "short": "手语是什么",
+        "durationSec": 2.4,
+        "video": "media/seg-01-intro.mp4",
+        "subtitles": "subtitles/seg-01-intro.vtt",
+        "practiceImage": "practice/seg-01-intro.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1.15,
+            "text": "手语是用手形、表情和动作表达意思的语言"
+          },
+          {
+            "start": 1.2,
+            "end": 2.35,
+            "text": "放松双肩，双手自然抬到胸前，我们开始"
+          }
+        ],
+        "prompts": [
+          "坐正或站稳，双肩自然下沉，不要耸肩",
+          "双手放松，手指自然舒展，抬到胸前约 20 厘米",
+          "眼睛看着对方，先给一个微笑",
+          "本节课每个动作都先看示范，再跟着练习三遍"
+        ],
+        "practiceTitle": "练习图 1 · 自然手型与站姿",
+        "practiceCaption": "要点：肩放松、手舒展、目光平视；对照图中手型，保持 5 秒后放松，重复 3 次。"
+      },
+      {
+        "id": "seg-02",
+        "index": 2,
+        "code": "S02",
+        "title": "挥手问好",
+        "short": "你好的手语",
+        "durationSec": 3,
+        "video": "media/seg-02-wave.mp4",
+        "subtitles": "subtitles/seg-02-wave.vtt",
+        "practiceImage": "practice/seg-02-wave.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1,
+            "text": "第二个动作：挥手问好（修订版）"
+          },
+          {
+            "start": 1.05,
+            "end": 2,
+            "text": "手掌张开，掌心朝向自己，指尖朝上"
+          },
+          {
+            "start": 2.05,
+            "end": 2.95,
+            "text": "以手腕带动，左右轻摆三次，幅度小而清晰"
+          }
+        ],
+        "prompts": [
+          "右手抬起至头部侧前方，手掌自然张开、五指并拢",
+          "掌心朝向自己（与面部大致相对），手腕放松",
+          "以手腕为轴带动手掌，左右轻摆三次",
+          "动作幅度小、节奏清晰，保持微笑与目光接触"
+        ],
+        "practiceTitle": "练习图 2（v1.1 修订）· 掌心朝己、手腕带动",
+        "practiceCaption": "新版动作要领：掌心朝向自己，以手腕带动轻摆。若与教师演示不一致，请核对课件标识是否为 1.1.0。"
+      },
+      {
+        "id": "seg-03",
+        "index": 3,
+        "code": "S03",
+        "title": "数字一到五",
+        "short": "用手指数数",
+        "durationSec": 3,
+        "video": "media/seg-03-numbers.mp4",
+        "subtitles": "subtitles/seg-03-numbers.vtt",
+        "practiceImage": "practice/seg-03-numbers.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1,
+            "text": "第三个动作：用手指表示数字一到五"
+          },
+          {
+            "start": 1.05,
+            "end": 2,
+            "text": "一伸食指，二伸食指和中指，三、四依次展开"
+          },
+          {
+            "start": 2.05,
+            "end": 2.95,
+            "text": "五指完全张开就是五，指尖朝上、掌心向前"
+          }
+        ],
+        "prompts": [
+          "握拳后依次伸出手指，每个数字保持 2 秒",
+          "一：食指伸直，其余四指握拳",
+          "二：食指与中指伸直分开；三：加无名指",
+          "四：伸出四指；五：五指全部张开"
+        ],
+        "practiceTitle": "练习图 3 · 数字 1—5 手型",
+        "practiceCaption": "要点：手指伸直、数量清楚；对照图中五种手型，从一到五连续做两遍。"
+      },
+      {
+        "id": "seg-04",
+        "index": 4,
+        "code": "S04",
+        "title": "谢谢与再见",
+        "short": "礼貌收尾",
+        "durationSec": 2.6,
+        "video": "media/seg-04-thanks.mp4",
+        "subtitles": "subtitles/seg-04-thanks.vtt",
+        "practiceImage": "practice/seg-04-thanks.png",
+        "cues": [
+          {
+            "start": 0.15,
+            "end": 1.1,
+            "text": "最后学两个礼貌动作：谢谢、再见"
+          },
+          {
+            "start": 1.15,
+            "end": 2,
+            "text": "谢谢：手握空拳，拇指伸出，从下巴向前轻送"
+          },
+          {
+            "start": 2.05,
+            "end": 2.55,
+            "text": "再见：抬手张开手掌，左右摆动"
+          }
+        ],
+        "prompts": [
+          "谢谢：右手握拳、拇指伸出，指尖贴在下巴下方",
+          "拇指与手腕一起向前轻送两下，同时点头微笑",
+          "再见：右手抬到头侧，手掌张开左右摆动",
+          "完整串联：问好 → 数字 → 谢谢 → 再见，连续练习一遍"
+        ],
+        "practiceTitle": "练习图 4 · 谢谢与再见",
+        "practiceCaption": "要点：谢谢动作从下巴向前送出；再见与第 2 小节挥手一致。完成后把四个分段连贯表演一次。"
+      }
+    ],
+    "onlineRoot": {
+      "ok": true,
+      "segments": [
+        {
+          "segmentId": "seg-01",
+          "playingMs": 3693,
+          "version": "1.1.0",
+          "frameFp": "6089bada",
+          "caption": "（当前无字幕）",
+          "practiceFp": "fd8d9bab",
+          "seg02": null
+        },
+        {
+          "segmentId": "seg-02",
+          "playingMs": 8035,
+          "version": "1.1.0",
+          "frameFp": "c3cb33e2",
+          "caption": "手掌张开，掌心朝向自己，指尖朝上",
+          "practiceFp": "535b825f",
+          "seg02": {
+            "captionSamples": [
+              {
+                "expected": "第二个动作：挥手问好（修订版）",
+                "observed": "第二个动作：挥手问好（修订版）",
+                "match": true
+              },
+              {
+                "expected": "手掌张开，掌心朝向自己，指尖朝上",
+                "observed": "手掌张开，掌心朝向自己，指尖朝上",
+                "match": true
+              },
+              {
+                "expected": "以手腕带动，左右轻摆三次，幅度小而清晰",
+                "observed": "以手腕带动，左右轻摆三次，幅度小而清晰",
+                "match": true
+              }
+            ],
+            "snapshot": {
+              "coursewareId": "slc-course-greetings",
+              "version": "1.1.0",
+              "buildId": "slc-course-greetings-1.1.0",
+              "packageDigest": "ec90b3961dbca63de644ab07809af9e108549ba210989ae8345eab467ee8feba",
+              "script": "assets/app.6b4c23b42b.js",
+              "segmentId": "seg-02",
+              "videoFile": "media/seg-02-wave.mp4",
+              "caption": "手掌张开，掌心朝向自己，指尖朝上",
+              "frameFp": "c3cb33e2",
+              "practiceFile": "practice/seg-02-wave.png",
+              "practiceFp": null,
+              "videoCurrentTime": 1.5,
+              "videoPaused": true,
+              "videoReadyState": 4,
+              "incidentCount": 0
+            }
+          }
+        },
+        {
+          "segmentId": "seg-03",
+          "playingMs": 14134,
+          "version": "1.1.0",
+          "frameFp": "c7af2841",
+          "caption": "（当前无字幕）",
+          "practiceFp": "f06d8406",
+          "seg02": null
+        },
+        {
+          "segmentId": "seg-04",
+          "playingMs": 17997,
+          "version": "1.1.0",
+          "frameFp": "afcad9a2",
+          "caption": "（当前无字幕）",
+          "practiceFp": "f00f2218",
+          "seg02": null
+        }
+      ],
+      "hosts": {
+        "127.0.0.1:8110": 17
+      }
+    },
+    "onlineRootRequestHosts": {
+      "127.0.0.1:8110": 17
+    },
+    "prefix": {
+      "ok": true,
+      "playingMs": 4016,
+      "wallMs": 14997,
+      "hosts": {
+        "127.0.0.1:8111": 10
+      },
+      "allPrefixed": true,
+      "samplePaths": [
+        "/slc/",
+        "/slc/assets/app.6b4c23b42b.js",
+        "/slc/assets/app.da60ec1b71.css",
+        "/slc/course-manifest.json",
+        "/slc/data/courses.json",
+        "/slc/subtitles/seg-01-intro.vtt",
+        "/slc/media/seg-01-intro.mp4",
+        "/slc/practice/seg-01-intro.png",
+        "/slc/subtitles/seg-02-wave.vtt",
+        "/slc/media/seg-02-wave.mp4"
+      ]
+    },
+    "offlineV1": {
+      "ok": true,
+      "wallMs": 17396,
+      "ttp": {
+        "nodeWallMs": 751,
+        "firstCanPlayInPageMs": 634,
+        "firstPlayingInPageMs": 688
+      },
+      "segments": [
+        {
+          "id": "seg-01",
+          "playingMs": 1077,
+          "version": "1.0.0",
+          "frameFp": "6089bada",
+          "practiceFp": "fd8d9bab"
+        },
+        {
+          "id": "seg-02",
+          "playingMs": 4670,
+          "version": "1.0.0",
+          "frameFp": "47a7761a",
+          "practiceFp": "0d96248d"
+        },
+        {
+          "id": "seg-03",
+          "playingMs": 9843,
+          "version": "1.0.0",
+          "frameFp": "c7af2841",
+          "practiceFp": "f06d8406"
+        },
+        {
+          "id": "seg-04",
+          "playingMs": 13960,
+          "version": "1.0.0",
+          "frameFp": "afcad9a2",
+          "practiceFp": "f00f2218"
+        }
+      ],
+      "seg02": {
+        "captionSamples": [
+          {
+            "expected": "第二个动作：挥手问好",
+            "observed": "第二个动作：挥手问好",
+            "match": true
+          },
+          {
+            "expected": "手掌张开，五指并拢，掌心向前",
+            "observed": "手掌张开，五指并拢，掌心向前",
+            "match": true
+          },
+          {
+            "expected": "以肘部带动，左右摆动三次",
+            "observed": "以肘部带动，左右摆动三次",
+            "match": true
+          }
+        ],
+        "snapshot": {
+          "coursewareId": "slc-course-greetings",
+          "version": "1.0.0",
+          "buildId": "slc-course-greetings-1.0.0",
+          "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+          "script": "assets/app.1bb857da98.js",
+          "segmentId": "seg-02",
+          "videoFile": "media/seg-02-wave.mp4",
+          "caption": "手掌张开，五指并拢，掌心向前",
+          "frameFp": "47a7761a",
+          "practiceFile": "practice/seg-02-wave.png",
+          "practiceFp": null,
+          "videoCurrentTime": 1.5,
+          "videoPaused": true,
+          "videoReadyState": 4,
+          "incidentCount": 0
+        }
+      },
+      "snapshot": {
+        "coursewareId": "slc-course-greetings",
+        "version": "1.0.0",
+        "buildId": "slc-course-greetings-1.0.0",
+        "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+        "script": "assets/app.1bb857da98.js",
+        "segmentId": "seg-02",
+        "videoFile": "media/seg-02-wave.mp4",
+        "caption": "手掌张开，五指并拢，掌心向前",
+        "frameFp": "47a7761a",
+        "practiceFile": "practice/seg-02-wave.png",
+        "practiceFp": "0d96248d",
+        "videoCurrentTime": 1.5,
+        "videoPaused": true,
+        "videoReadyState": 4,
+        "incidentCount": 0
+      },
+      "hosts": {
+        "127.0.0.1:8120": 24
+      }
+    },
+    "requestProvenanceOfflineV1": {
+      "hosts": {
+        "127.0.0.1:8120": 24
+      },
+      "allLoopback": true,
+      "dataFromLocal": 2,
+      "mediaFromLocal": true,
+      "logSummary": {
+        "entries": 25,
+        "bytes": 404289,
+        "byPath": {
+          "/": {
+            "count": 3,
+            "bytes": 1557,
+            "statuses": {
+              "200": 3
+            }
+          },
+          "/assets/app.da60ec1b71.css": {
+            "count": 2,
+            "bytes": 22720,
+            "statuses": {
+              "200": 2
+            }
+          },
+          "/assets/app.1bb857da98.js": {
+            "count": 2,
+            "bytes": 64380,
+            "statuses": {
+              "200": 2
+            }
+          },
+          "/course-manifest.json": {
+            "count": 2,
+            "bytes": 6792,
+            "statuses": {
+              "200": 2
+            }
+          },
+          "/data/courses.json": {
+            "count": 2,
+            "bytes": 11678,
+            "statuses": {
+              "200": 2
+            }
+          },
+          "/subtitles/seg-01-intro.vtt": {
+            "count": 2,
+            "bytes": 372,
+            "statuses": {
+              "200": 2
+            }
+          },
+          "/media/seg-01-intro.mp4": {
+            "count": 2,
+            "bytes": 20288,
+            "statuses": {
+              "206": 2
+            }
+          },
+          "/practice/seg-01-intro.png": {
+            "count": 1,
+            "bytes": 60574,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/subtitles/seg-02-wave.vtt": {
+            "count": 1,
+            "bytes": 217,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/media/seg-02-wave.mp4": {
+            "count": 1,
+            "bytes": 16319,
+            "statuses": {
+              "206": 1
+            }
+          },
+          "/practice/seg-02-wave.png": {
+            "count": 1,
+            "bytes": 62596,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/subtitles/seg-03-numbers.vtt": {
+            "count": 1,
+            "bytes": 274,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/media/seg-03-numbers.mp4": {
+            "count": 1,
+            "bytes": 6741,
+            "statuses": {
+              "206": 1
+            }
+          },
+          "/practice/seg-03-numbers.png": {
+            "count": 1,
+            "bytes": 52135,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/subtitles/seg-04-thanks.vtt": {
+            "count": 1,
+            "bytes": 256,
+            "statuses": {
+              "200": 1
+            }
+          },
+          "/media/seg-04-thanks.mp4": {
+            "count": 1,
+            "bytes": 12307,
+            "statuses": {
+              "206": 1
+            }
+          },
+          "/practice/seg-04-thanks.png": {
+            "count": 1,
+            "bytes": 65083,
+            "statuses": {
+              "200": 1
+            }
+          }
+        }
+      },
+      "note": "教室场景的课程数据、清单、视频、字幕、练习图全部来自解包目录经 127.0.0.1:8120 提供的本机请求；浏览器记录中无任何外部主机。"
+    },
+    "offlineV2Seg02": {
+      "snapshot": {
+        "coursewareId": "slc-course-greetings",
+        "version": "1.1.0",
+        "buildId": "slc-course-greetings-1.1.0",
+        "packageDigest": "ec90b3961dbca63de644ab07809af9e108549ba210989ae8345eab467ee8feba",
+        "script": "assets/app.6b4c23b42b.js",
+        "segmentId": "seg-02",
+        "videoFile": "media/seg-02-wave.mp4",
+        "caption": "手掌张开，掌心朝向自己，指尖朝上",
+        "frameFp": "c3cb33e2",
+        "practiceFile": "practice/seg-02-wave.png",
+        "practiceFp": "535b825f",
+        "videoCurrentTime": 1.5,
+        "videoPaused": true,
+        "videoReadyState": 4,
+        "incidentCount": 0
+      },
+      "canonicalFrameFp": "c3cb33e2",
+      "captionSamples": [
+        {
+          "expected": "第二个动作：挥手问好（修订版）",
+          "observed": "第二个动作：挥手问好（修订版）",
+          "match": true
+        },
+        {
+          "expected": "手掌张开，掌心朝向自己，指尖朝上",
+          "observed": "手掌张开，掌心朝向自己，指尖朝上",
+          "match": true
+        },
+        {
+          "expected": "以手腕带动，左右轻摆三次，幅度小而清晰",
+          "observed": "以手腕带动，左右轻摆三次，幅度小而清晰",
+          "match": true
+        }
+      ],
+      "hosts": {
+        "127.0.0.1:8121": 8
+      }
+    },
+    "fileCompare": {
+      "sameNameVideoV1": "004e29e399b40be3fbb56122a29eb74ef4dcf2cfcc72021f09bd0a1651bd1a62",
+      "sameNameVideoV2": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567",
+      "seg02VideoDifferent": true,
+      "practiceV1": "a86043d0a4b636d58f53955da911770f51761b7b5a5f679c0861ac038c3a7051",
+      "practiceV2": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083",
+      "seg02PracticeDifferent": true,
+      "unchangedSeg01VideoSame": true,
+      "unchangedSeg03VideoSame": true,
+      "unchangedSeg04VideoSame": true,
+      "unchangedSeg01PracticeSame": true
+    },
+    "identityDiff": {
+      "version": true,
+      "buildId": true,
+      "script": true,
+      "frameFp": true,
+      "practiceFp": true,
+      "videoBytes": true,
+      "practiceBytes": true,
+      "captionText": true,
+      "v1HasOldWording": true,
+      "v2HasNewWording": true
+    },
+    "updateAbort": {
+      "exitCode": 10,
+      "report": {
+        "ok": false,
+        "fromVersion": "1.0.0",
+        "toVersion": "1.1.0",
+        "transferredBytes": 38665,
+        "transferredFiles": [
+          {
+            "path": "assets/app.6b4c23b42b.js",
+            "bytes": 32190,
+            "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+          },
+          {
+            "path": "data/courses.json",
+            "bytes": 5956,
+            "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+          },
+          {
+            "path": "index.html",
+            "bytes": 519,
+            "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+          }
+        ],
+        "reusedFiles": 2,
+        "startedAt": "2026-12-09T15:20:09.800Z",
+        "error": "下载中断（已传输 11527 字节，达到模拟阈值）",
+        "interrupted": true,
+        "failedAt": "2026-12-09T15:20:11.102Z"
+      }
+    },
+    "afterAbortV1": {
+      "playingMs": 2481,
+      "segmentId": "seg-02",
+      "frameFp": "47a7761a",
+      "expectedFp": "47a7761a",
+      "fpMatch": true,
+      "practiceFp": "0d96248d",
+      "expectedPracticeFp": "0d96248d",
+      "pfMatch": true,
+      "version": "1.0.0"
+    },
+    "updateComplete": {
+      "exitCode": 0,
+      "report": {
+        "ok": true,
+        "fromVersion": "1.0.0",
+        "toVersion": "1.1.0",
+        "transferredBytes": 113096,
+        "transferredFiles": [
+          {
+            "path": "assets/app.6b4c23b42b.js",
+            "bytes": 32190,
+            "sha256": "6b4c23b42bfaf1f98cc6f8b36776a469dcf9c41da800d9e033fc24a28c0eeb16"
+          },
+          {
+            "path": "data/courses.json",
+            "bytes": 5956,
+            "sha256": "937910e8cc66c29a3701bbfc8e611f4f13a88f5eaf3d177ea169f526e3685c61"
+          },
+          {
+            "path": "index.html",
+            "bytes": 519,
+            "sha256": "3d524277bedd2f721729db56ac7f1c775107de90505219413d13e5aaedcb538a"
+          },
+          {
+            "path": "media/seg-02-wave.mp4",
+            "bytes": 11527,
+            "sha256": "c17ef705758377bba5f041558a1ea8ac3789297a910664e8064cc0aa7058e567"
+          },
+          {
+            "path": "practice/seg-02-wave.png",
+            "bytes": 62065,
+            "sha256": "46efdebf208d8796874160f9f586a04f1ca1ac5959d69a66c9a98c5d98bd2083"
+          },
+          {
+            "path": "subtitles/seg-02-wave.vtt",
+            "bytes": 259,
+            "sha256": "373d57df728ef6954cc08324fe01576c4dfb7922bf77ca7cf50bbc7e80113d04"
+          },
+          {
+            "path": "离线使用说明.txt",
+            "bytes": 580,
+            "sha256": "2c60968c08631e2afd9aee71f95f395b3b1c0e7e91442d0b277e1cbcec520be8"
+          }
+        ],
+        "reusedFiles": 10,
+        "startedAt": "2026-12-09T15:20:17.457Z",
+        "finishedAt": "2026-12-09T15:20:18.349Z",
+        "message": "更新完成：1.0.0 -> 1.1.0，传输 113096 字节（7 个变化文件），复用 10 个未变化文件。"
+      },
+      "window": {
+        "start": "2026-12-09T15:20:16.816Z",
+        "end": "2026-12-09T15:20:18.356Z"
+      }
+    },
+    "updateInstallPlay": {
+      "version": "1.1.0",
+      "frameFp": "c3cb33e2",
+      "publishedV2Fp": "c3cb33e2",
+      "fpMatch": true,
+      "manifestOk": true,
+      "mediaShaOk": true
+    },
+    "incident": {
+      "recordId": "inc-20261209T15202-4c8f0c",
+      "recordPath": "internal/incidents/playback-failure-inc-20261209T15202-4c8f0c.json",
+      "segmentId": "seg-03",
+      "mediaError": {
+        "code": 4,
+        "name": "MEDIA_ERR_SRC_NOT_SUPPORTED",
+        "message": "MEDIA_ELEMENT_ERROR: Format error"
+      },
+      "httpProbe": {
+        "ok": false,
+        "status": 404,
+        "statusText": "Not Found",
+        "ms": 101
+      },
+      "missing404": true,
+      "stackHasBundle": true
+    },
+    "swapMatrix": {
+      "pathSwap": [
+        {
+          "materials": "slc-course-greetings-1.1.0",
+          "exit": 2,
+          "verified": false,
+          "code": "BINDING_MISMATCH",
+          "pass": true,
+          "reasons": [
+            "版本不一致：记录=1.0.0，材料=1.1.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=slc-course-greetings-1.1.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.6b4c23b42b.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.6b4c23b42b.js"
+          ]
+        },
+        {
+          "materials": "fable-sign-alpha-0.1.0",
+          "exit": 2,
+          "verified": false,
+          "code": "BINDING_MISMATCH",
+          "pass": true,
+          "reasons": [
+            "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+            "版本不一致：记录=1.0.0，材料=0.1.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-alpha-0.1.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.b10ef3eb13.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.b10ef3eb13.js"
+          ]
+        },
+        {
+          "materials": "fable-sign-beta-0.2.0",
+          "exit": 2,
+          "verified": false,
+          "code": "BINDING_MISMATCH",
+          "pass": true,
+          "reasons": [
+            "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-beta",
+            "版本不一致：记录=1.0.0，材料=0.2.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-beta-0.2.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.3f6b785c7f.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.3f6b785c7f.js"
+          ]
+        },
+        {
+          "materials": "fable-sign-gamma-0.3.0",
+          "exit": 2,
+          "verified": false,
+          "code": "BINDING_MISMATCH",
+          "pass": true,
+          "reasons": [
+            "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-gamma",
+            "版本不一致：记录=1.0.0，材料=0.3.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-gamma-0.3.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.8286d7000e.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.8286d7000e.js"
+          ]
+        }
+      ],
+      "directorySwap": [
+        {
+          "step": "放入正确材料",
+          "exit": 0,
+          "ok": true
+        },
+        {
+          "step": "换上 fable-a 材料",
+          "exit": 2,
+          "ok": true,
+          "reasons": [
+            "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+            "版本不一致：记录=1.0.0，材料=0.1.0",
+            "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-alpha-0.1.0",
+            "脚本文件不一致：记录=app.1bb857da98.js，材料=app.b10ef3eb13.js",
+            "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.b10ef3eb13.js"
+          ]
+        },
+        {
+          "step": "换回正确材料",
+          "exit": 0,
+          "ok": true
+        }
+      ]
+    },
+    "fictional": [
+      {
+        "dir": "fable-a",
+        "id": "fable-sign-alpha",
+        "version": "0.1.0",
+        "badge": "fable-sign-alpha · 0.1.0",
+        "playingMs": 1165,
+        "frameFp": "1872942d",
+        "sampleFrameFp": "1872942d",
+        "captionSamples": [
+          {
+            "expected": "虚构课件 A：点菜时的手语",
+            "observed": "虚构课件 A：点菜时的手语",
+            "match": true
+          },
+          {
+            "expected": "这是一段仅用于测试的合成画面与字幕",
+            "observed": "这是一段仅用于测试的合成画面与字幕",
+            "match": true
+          }
+        ],
+        "practiceFp": "2a73dc01",
+        "pageErrors": []
+      },
+      {
+        "dir": "fable-b",
+        "id": "fable-sign-beta",
+        "version": "0.2.0",
+        "badge": "fable-sign-beta · 0.2.0",
+        "playingMs": 1959,
+        "frameFp": "e9b2ed42",
+        "sampleFrameFp": "e9b2ed42",
+        "captionSamples": [
+          {
+            "expected": "虚构课件 B：路口通行手势",
+            "observed": "虚构课件 B：路口通行手势",
+            "match": true
+          },
+          {
+            "expected": "画面为琥珀色，角标 FABLE-B · 0.2",
+            "observed": "画面为琥珀色，角标 FABLE-B · 0.2",
+            "match": true
+          }
+        ],
+        "practiceFp": "cb401930",
+        "pageErrors": []
+      },
+      {
+        "dir": "fable-c",
+        "id": "fable-sign-gamma",
+        "version": "0.3.0",
+        "badge": "fable-sign-gamma · 0.3.0",
+        "playingMs": 2403,
+        "frameFp": "c8b6706f",
+        "sampleFrameFp": "c8b6706f",
+        "captionSamples": [
+          {
+            "expected": "虚构课件 C：晴天与下雨的手语",
+            "observed": "虚构课件 C：晴天与下雨的手语",
+            "match": true
+          },
+          {
+            "expected": "画面为紫色，角标 FABLE-C · 0.3",
+            "observed": "画面为紫色，角标 FABLE-C · 0.3",
+            "match": true
+          }
+        ],
+        "practiceFp": "7637b7ca",
+        "pageErrors": []
+      }
+    ]
+  },
+  "artifacts": {
+    "v1": {
+      "zipBytes": 292810,
+      "zipSha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471",
+      "mediaBytes": 285899,
+      "version": "1.0.0",
+      "buildId": "slc-course-greetings-1.0.0",
+      "js": "assets/app.1bb857da98.js"
+    },
+    "v2": {
+      "zipBytes": 287825,
+      "zipSha256": "02de3d74a3399e2d496dedb8b66bdbca4b549656ae78f2de228263ffa1239a8c",
+      "mediaBytes": 280576,
+      "version": "1.1.0",
+      "buildId": "slc-course-greetings-1.1.0",
+      "js": "assets/app.6b4c23b42b.js"
+    }
+  },
+  "finishedAt": "2026-12-09T15:20:51.621Z",
+  "checksPass": 38,
+  "checksTotal": 38
+}

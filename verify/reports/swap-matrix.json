@@ -1,0 +1,83 @@
+{
+  "pathSwap": [
+    {
+      "materials": "slc-course-greetings-1.1.0",
+      "exit": 2,
+      "verified": false,
+      "code": "BINDING_MISMATCH",
+      "pass": true,
+      "reasons": [
+        "版本不一致：记录=1.0.0，材料=1.1.0",
+        "构建号不一致：记录=slc-course-greetings-1.0.0，材料=slc-course-greetings-1.1.0",
+        "脚本文件不一致：记录=app.1bb857da98.js，材料=app.6b4c23b42b.js",
+        "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.6b4c23b42b.js"
+      ]
+    },
+    {
+      "materials": "fable-sign-alpha-0.1.0",
+      "exit": 2,
+      "verified": false,
+      "code": "BINDING_MISMATCH",
+      "pass": true,
+      "reasons": [
+        "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+        "版本不一致：记录=1.0.0，材料=0.1.0",
+        "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-alpha-0.1.0",
+        "脚本文件不一致：记录=app.1bb857da98.js，材料=app.b10ef3eb13.js",
+        "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.b10ef3eb13.js"
+      ]
+    },
+    {
+      "materials": "fable-sign-beta-0.2.0",
+      "exit": 2,
+      "verified": false,
+      "code": "BINDING_MISMATCH",
+      "pass": true,
+      "reasons": [
+        "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-beta",
+        "版本不一致：记录=1.0.0，材料=0.2.0",
+        "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-beta-0.2.0",
+        "脚本文件不一致：记录=app.1bb857da98.js，材料=app.3f6b785c7f.js",
+        "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.3f6b785c7f.js"
+      ]
+    },
+    {
+      "materials": "fable-sign-gamma-0.3.0",
+      "exit": 2,
+      "verified": false,
+      "code": "BINDING_MISMATCH",
+      "pass": true,
+      "reasons": [
+        "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-gamma",
+        "版本不一致：记录=1.0.0，材料=0.3.0",
+        "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-gamma-0.3.0",
+        "脚本文件不一致：记录=app.1bb857da98.js，材料=app.8286d7000e.js",
+        "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.8286d7000e.js"
+      ]
+    }
+  ],
+  "directorySwap": [
+    {
+      "step": "放入正确材料",
+      "exit": 0,
+      "ok": true
+    },
+    {
+      "step": "换上 fable-a 材料",
+      "exit": 2,
+      "ok": true,
+      "reasons": [
+        "课件标识不一致：记录=slc-course-greetings，材料=fable-sign-alpha",
+        "版本不一致：记录=1.0.0，材料=0.1.0",
+        "构建号不一致：记录=slc-course-greetings-1.0.0，材料=fable-sign-alpha-0.1.0",
+        "脚本文件不一致：记录=app.1bb857da98.js，材料=app.b10ef3eb13.js",
+        "堆栈脚本不一致：堆栈=app.1bb857da98.js，材料=app.b10ef3eb13.js"
+      ]
+    },
+    {
+      "step": "换回正确材料",
+      "exit": 0,
+      "ok": true
+    }
+  ]
+}

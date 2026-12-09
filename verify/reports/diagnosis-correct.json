@@ -1,0 +1,79 @@
+{
+  "verified": true,
+  "code": "OK",
+  "recordPath": "internal/incidents/playback-failure-inc-20261209T15202-4c8f0c.json",
+  "materialsDir": "internal/diagnostics/slc-course-greetings-1.0.0",
+  "courseware": {
+    "coursewareId": "slc-course-greetings",
+    "version": "1.0.0",
+    "buildId": "slc-course-greetings-1.0.0",
+    "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+    "artifact": {
+      "packageDir": "release/slc-course-greetings-1.0.0",
+      "zip": "release/slc-course-greetings-1.0.0.zip",
+      "zipSha256": "c9d1fbbdb2b91da566ea997cf34ffd22afcebdab7dfca76e6a84d915c927e471"
+    }
+  },
+  "incident": {
+    "recordId": "inc-20261209T15202-4c8f0c",
+    "capturedAt": "2026-12-09T15:20:22.761Z",
+    "segmentId": "seg-03",
+    "segmentTitle": "数字一到五",
+    "mediaPath": "media/seg-03-numbers.mp4",
+    "mediaError": {
+      "code": 4,
+      "name": "MEDIA_ERR_SRC_NOT_SUPPORTED",
+      "message": "MEDIA_ELEMENT_ERROR: Format error"
+    },
+    "httpProbe": {
+      "ok": false,
+      "status": 404,
+      "statusText": "Not Found",
+      "ms": 101
+    }
+  },
+  "artifactCheck": {
+    "status": "missing",
+    "path": "verify/tmp/incident-v1/media/seg-03-numbers.mp4",
+    "expectedSha256": "46b5e7c6d423818909416360f9d3ef1858b4375704f84f67d0684df7831012b8",
+    "expectedSize": 6741
+  },
+  "origin": [
+    {
+      "function": "ue",
+      "source": "src/app/report.js",
+      "line": 32,
+      "column": 14,
+      "originalName": null,
+      "generated": {
+        "file": "app.1bb857da98.js",
+        "line": 1,
+        "column": 5736
+      }
+    },
+    {
+      "function": "Z",
+      "source": "src/app/report.js",
+      "line": 76,
+      "column": 11,
+      "originalName": "stackNow",
+      "generated": {
+        "file": "app.1bb857da98.js",
+        "line": 1,
+        "column": 6732
+      }
+    },
+    {
+      "function": null,
+      "source": "src/app/player-controller.js",
+      "line": 156,
+      "column": 22,
+      "originalName": "capturePlaybackFailure",
+      "generated": {
+        "file": "app.1bb857da98.js",
+        "line": 4,
+        "column": 2888
+      }
+    }
+  ]
+}

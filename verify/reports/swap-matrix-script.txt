@@ -1,0 +1,19 @@
+PASS  fable-sign-alpha-0.1.0                 别包 exit=2(期望2) BINDING_MISMATCH
+PASS  fable-sign-beta-0.2.0                  别包 exit=2(期望2) BINDING_MISMATCH
+PASS  fable-sign-gamma-0.3.0                 别包 exit=2(期望2) BINDING_MISMATCH
+PASS  slc-course-greetings-1.0.0             正确 exit=0(期望0) OK
+PASS  slc-course-greetings-1.1.0             别包 exit=2(期望2) BINDING_MISMATCH
+
+换包矩阵结果：
+┌─────────┬──────────────────────────────┬────────────┬──────────┬──────────────┬──────────┬────────────────────┬──────┐
+│ (index) │ materials                    │ role       │ exitCode │ expectedExit │ verified │ code               │ pass │
+├─────────┼──────────────────────────────┼────────────┼──────────┼──────────────┼──────────┼────────────────────┼──────┤
+│ 0       │ 'fable-sign-alpha-0.1.0'     │ '别包材料' │ 2        │ 2            │ false    │ 'BINDING_MISMATCH' │ true │
+│ 1       │ 'fable-sign-beta-0.2.0'      │ '别包材料' │ 2        │ 2            │ false    │ 'BINDING_MISMATCH' │ true │
+│ 2       │ 'fable-sign-gamma-0.3.0'     │ '别包材料' │ 2        │ 2            │ false    │ 'BINDING_MISMATCH' │ true │
+│ 3       │ 'slc-course-greetings-1.0.0' │ '正确材料' │ 0        │ 0            │ true     │ 'OK'               │ true │
+│ 4       │ 'slc-course-greetings-1.1.0' │ '别包材料' │ 2        │ 2            │ false    │ 'BINDING_MISMATCH' │ true │
+└─────────┴──────────────────────────────┴────────────┴──────────┴──────────────┴──────────┴────────────────────┴──────┘
+✅ 换包核验行为符合预期：别包材料均提示无法核实，正确材料可查。
+
+[stderr]

@@ -1,0 +1,58 @@
+{
+  "schema": "slc-package-manifest/1",
+  "coursewareId": "fable-sign-alpha",
+  "courseId": "fable-sign-alpha",
+  "version": "0.1.0",
+  "releaseTag": "fable-a",
+  "channel": "fixture",
+  "theme": "fable",
+  "builtAt": "2026-12-01T00:00:00.000Z",
+  "buildId": "fable-sign-alpha-0.1.0",
+  "packageDigest": "35c3ff24b2acda5c27bc97a47cc4ac549d64b1c1233c754b829f70331d94cbf9",
+  "app": {
+    "script": "assets/app.b10ef3eb13.js",
+    "style": "assets/app.da60ec1b71.css",
+    "jsSha256": "b10ef3eb132fe2cf0c996d9d0547a4ce74a5e28e10a9da912b47e89ab1fb3478",
+    "cssSha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+  },
+  "mediaBytes": 62800,
+  "fileCount": 7,
+  "files": [
+    {
+      "path": "assets/app.b10ef3eb13.js",
+      "size": 32182,
+      "sha256": "b10ef3eb132fe2cf0c996d9d0547a4ce74a5e28e10a9da912b47e89ab1fb3478"
+    },
+    {
+      "path": "assets/app.da60ec1b71.css",
+      "size": 11360,
+      "sha256": "da60ec1b71bebcb0289091666b3ce7259b408854e99ef67c24badf44e2c52d23"
+    },
+    {
+      "path": "data/courses.json",
+      "size": 1561,
+      "sha256": "75a7b0d155264c348c084e180b4885af2edfb4334b540c682c8a6052aaac567e"
+    },
+    {
+      "path": "index.html",
+      "size": 510,
+      "sha256": "60ae0180b54ac30dea055df7d358469293a920a61c4c580420116975df0db610"
+    },
+    {
+      "path": "media/seg1.mp4",
+      "size": 5905,
+      "sha256": "4542f91c13b692bba8e731a054f31a8ebfde4ba6ce3cafadee639c6b7baeeecf"
+    },
+    {
+      "path": "practice/seg1.png",
+      "size": 56895,
+      "sha256": "31b8592e0a699b17a239194af87eaf1f9e68a49c1e11a1f24eaa152be6a525c9"
+    },
+    {
+      "path": "subtitles/seg1.vtt",
+      "size": 161,
+      "sha256": "c20df901e6b99917cd11549bccd448b298f004ce261c7f6e9e6f0280c6299f9c"
+    }
+  ],
+  "fictional": true
+}

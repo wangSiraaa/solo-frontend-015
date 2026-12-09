@@ -1,0 +1,62 @@
+{
+  "recordSchema": "slc-incident/1",
+  "recordId": "inc-20261209T15202-4c8f0c",
+  "kind": "segment-playback-failure",
+  "capturedAt": "2026-12-09T15:20:22.761Z",
+  "courseware": {
+    "coursewareId": "slc-course-greetings",
+    "version": "1.0.0",
+    "buildId": "slc-course-greetings-1.0.0",
+    "packageDigest": "9b04c8bf5b18cebc2e1d7fc014d1ccde715b53021c4e6bbd1859a09618dc340d",
+    "jsFile": "assets/app.1bb857da98.js"
+  },
+  "courseId": "slc-greetings",
+  "segment": {
+    "segmentId": "seg-03",
+    "index": 3,
+    "title": "数字一到五",
+    "mediaPath": "media/seg-03-numbers.mp4"
+  },
+  "mediaUrl": "http://127.0.0.1:8130/media/seg-03-numbers.mp4",
+  "httpProbe": {
+    "ok": false,
+    "status": 404,
+    "statusText": "Not Found",
+    "ms": 101
+  },
+  "mediaError": {
+    "code": 4,
+    "name": "MEDIA_ERR_SRC_NOT_SUPPORTED",
+    "message": "MEDIA_ELEMENT_ERROR: Format error"
+  },
+  "href": "http://127.0.0.1:8130/#/course/slc-greetings/segment/seg-03",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36",
+  "language": "zh-CN",
+  "lifecycle": [
+    {
+      "t": 288,
+      "event": "set-src",
+      "url": "http://127.0.0.1:8130/media/seg-03-numbers.mp4"
+    },
+    {
+      "t": 689,
+      "event": "loadstart"
+    },
+    {
+      "t": 772,
+      "event": "vtt-loaded",
+      "cues": 3
+    },
+    {
+      "t": 789,
+      "event": "error"
+    }
+  ],
+  "stack": "Error: slc-playback-failure\n    at ue (http://127.0.0.1:8130/assets/app.1bb857da98.js:1:5736)\n    at Z (http://127.0.0.1:8130/assets/app.1bb857da98.js:1:6732)\n    at http://127.0.0.1:8130/assets/app.1bb857da98.js:4:2888",
+  "buildStamp": {
+    "buildId": "slc-course-greetings-1.0.0",
+    "coursewareId": "slc-course-greetings",
+    "version": "1.0.0"
+  },
+  "artifactHint": "verify/tmp/incident-v1"
+}

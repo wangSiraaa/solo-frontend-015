@@ -1,0 +1,33 @@
+{
+  "schema": "slc-diagnostic-materials/1",
+  "coursewareId": "fable-sign-alpha",
+  "version": "0.1.0",
+  "buildId": "fable-sign-alpha-0.1.0",
+  "theme": "fable",
+  "fictional": true,
+  "jsFile": "assets/app.b10ef3eb13.js",
+  "jsSha256": "b10ef3eb132fe2cf0c996d9d0547a4ce74a5e28e10a9da912b47e89ab1fb3478",
+  "map": {
+    "file": "app.js.map",
+    "sha256": "afa6fabf27788219fa883a23e30f6c7271a51a121b432f523fc39ee27dbd156b",
+    "bytes": 84407
+  },
+  "packageManifest": "package-manifest.json",
+  "packageDigest": "35c3ff24b2acda5c27bc97a47cc4ac549d64b1c1233c754b829f70331d94cbf9",
+  "package": {
+    "dir": "fixtures/fictional/fable-a"
+  },
+  "segments": [
+    {
+      "segmentId": "fable-a-seg1",
+      "index": 1,
+      "title": "虚构课件 A · 社区菜单手语",
+      "mediaPath": "media/seg1.mp4",
+      "subtitlePath": "subtitles/seg1.vtt",
+      "practicePath": "practice/seg1.png"
+    }
+  ],
+  "bindingSig": "f7f8e1f173fd6d019aae45197f6cdcdbfdfe3f82d5129352f310d6aafb0409cd",
+  "boundAt": "2026-12-09T15:12:14.560Z",
+  "verifyHint": "diagnose.mjs 会核对记录中的 coursewareId/version/buildId/脚本名与本清单；不一致即判定“无法核实”。"
+}

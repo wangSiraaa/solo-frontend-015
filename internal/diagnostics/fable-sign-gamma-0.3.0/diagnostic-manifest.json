@@ -1,0 +1,33 @@
+{
+  "schema": "slc-diagnostic-materials/1",
+  "coursewareId": "fable-sign-gamma",
+  "version": "0.3.0",
+  "buildId": "fable-sign-gamma-0.3.0",
+  "theme": "fable",
+  "fictional": true,
+  "jsFile": "assets/app.8286d7000e.js",
+  "jsSha256": "8286d7000ead78de958cea5ba855ee5c60c92a301fda9af3c9e490de3f8da522",
+  "map": {
+    "file": "app.js.map",
+    "sha256": "54fd235de8325c052b8ac90b4ce2a5a97576688cfdc9f411b4ac2f85f0767b7e",
+    "bytes": 84407
+  },
+  "packageManifest": "package-manifest.json",
+  "packageDigest": "e0e219e50209b25828aa8c368c6194d31acbcebb05702d79223b7f9af14eba60",
+  "package": {
+    "dir": "fixtures/fictional/fable-c"
+  },
+  "segments": [
+    {
+      "segmentId": "fable-c-seg1",
+      "index": 1,
+      "title": "虚构课件 C · 天气表达",
+      "mediaPath": "media/seg1.mp4",
+      "subtitlePath": "subtitles/seg1.vtt",
+      "practicePath": "practice/seg1.png"
+    }
+  ],
+  "bindingSig": "63a0482b35e9e8c41a2018a1ee5a3c242b42ad2233b8d8edd2536415c4a9740f",
+  "boundAt": "2026-12-09T15:12:14.574Z",
+  "verifyHint": "diagnose.mjs 会核对记录中的 coursewareId/version/buildId/脚本名与本清单；不一致即判定“无法核实”。"
+}
